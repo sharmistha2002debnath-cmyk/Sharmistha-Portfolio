@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI assistant for project disclosure · Sharmistha Debnath</title>
+  <meta name="description" content="Case study: an AI chat widget that lets communities ask about a public project or report a concern, with an admin panel and account hub.">
+  <meta name="color-scheme" content="light">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Caveat:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="fn cs">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="fn-bar">
+    <a class="fn-name" href="../index.html">Sharmistha Debnath</a>
+    <nav class="fn-nav" aria-label="Primary">
+      <a href="../index.html#work" aria-current="page">Work</a>
+      <a href="../index.html#about">About</a>
+      <a class="opt" href="../index.html#words">Kind words</a>
+      <a class="cta c-coral sm" href="#contact">Say hi</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero wrap">
+      <a class="cta c-coral sm back" href="../index.html#work">← All work</a>
+      <p class="mono rv">Case study 01</p>
+      <h1 class="cs-title rv">An AI assistant for <span class="serif">public project</span> disclosure</h1>
+      <p class="cs-intro rv">A chat widget that sits on a project's website. People can ask what the project is doing, or report a concern about it, with the option to stay anonymous.</p>
+
+      <dl class="meta-grid rv">
+        <div><dt class="mono">Role</dt><dd>UX/UI Designer</dd></div>
+        <div><dt class="mono">Scope</dt><dd>Chat widget, admin panel, account hub</dd></div>
+        <div><dt class="mono">Platform</dt><dd>Embeddable web widget, SaaS</dd></div>
+        <div><dt class="mono">Year</dt><dd>2025</dd></div>
+      </dl>
+    </section>
+
+    <div class="wrap rv">
+      <figure class="stage" style="margin:0">
+        <div class="stage-pad pv-a" style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));justify-items:center;align-items:start">
+          <div class="mk mk-panel">
+            <div class="mk-head"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
+            <div class="mk-center">
+              <span class="mk-ava"><i></i></span>
+              <p class="mk-h">Project Assistant</p>
+              <p class="mk-p">I can answer questions about this project or record a concern.</p>
+              <span class="mk-btn">Start now</span>
+            </div>
+          </div>
+          <div class="mk mk-panel">
+            <div class="mk-head"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
+            <p class="mk-h">How can I help today?</p>
+            <p class="mk-p">Choose one to begin.</p>
+            <div class="mk-card"><b>Ask a question</b><span>About this project, its impact and reports</span></div>
+            <div class="mk-card"><b>Report a concern</b><span>You can choose to stay anonymous</span></div>
+          </div>
+          <div class="mk mk-panel">
+            <div class="mk-head"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
+            <div class="mk-chat">
+              <span class="mk-bubble">Hi Alex, what do you want to ask today?</span>
+              <span class="mk-bubble me">Where can I find the disclosure documents?</span>
+              <span class="mk-bubble">They're in the project library. Here are the three most recent…</span>
+            </div>
+            <div class="mk-field" style="margin-top:14px;margin-bottom:0">Ask anything…</div>
+          </div>
+        </div>
+      </figure>
+      <p class="mono caption">Widget: welcome, the two-way choice, and the question thread. Redrawn without branding.</p>
+    </div>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">01</span><h2>Context</h2></div>
+        <div class="prose">
+          <p class="big rv">Large infrastructure projects have to publish how they affect the environment and the people around them, and they have to give those people a way to complain.</p>
+          <p class="rv">That information usually sits in long PDF reports, and a complaint usually means finding a form or an email address. The client wanted one small assistant they could place on a project's site. It answers questions about the project and its reports, and it takes complaints in a structured way.</p>
+          <p class="rv">There were two kinds of users. Community members use the widget, often once and often worried. Organisation staff set it up, brand it and manage their account.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">02</span><h2>What I designed</h2></div>
+        <div class="prose">
+          <ul>
+            <li class="rv"><span class="mono">A</span><span><b>The chat widget.</b> Minimised and expanded states, welcome, question thread, complaint form and confirmation.</span></li>
+            <li class="rv"><span class="mono">B</span><span><b>The admin panel.</b> Brand colours, font, logo and chat icon, launcher and greeting text, and complaint categories.</span></li>
+            <li class="rv"><span class="mono">C</span><span><b>The account hub.</b> Profile and security, products, a marketplace filtered by use case and sector, training with badges, support tickets and an activity log.</span></li>
+            <li class="rv"><span class="mono">D</span><span><b>A shared component set</b> for all three, so the widget and the dashboard behave the same way.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap">
+        <div class="section-head rv">
+          <h2 class="section-title" style="font-size:clamp(32px,4.4vw,60px)">Design decisions</h2>
+          <span class="mono">06</span>
+        </div>
+
+        <div class="decisions">
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">01 · Two doors, not a menu</span>
+              <h3>The widget opens with a single choice: ask, or report.</h3>
+              <p>A worried person shouldn't have to work out what a chatbot can do. Showing the two jobs side by side tells them both what it's for and where to go, before they type anything.</p>
+            </div>
+            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+              <div class="mk mk-panel">
+                <div class="mk-head"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
+                <p class="mk-h">How can I help today?</p>
+                <div class="mk-card"><b>Ask a question</b><span>About this project, its impact and reports</span></div>
+                <div class="mk-card"><b>Report a concern</b><span>You can choose to stay anonymous</span></div>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">02 · Anonymity comes first</span>
+              <h3>The first question on the complaint form is who you want to be.</h3>
+              <p>Someone reporting a problem with a project in their town may be afraid of being identified. So the form opens with that choice: give a name and contact details, or report anonymously. The fields below change to match, so nobody fills in a name before they've decided.</p>
+            </div>
+            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+              <div class="mk mk-panel">
+                <p class="mk-h">Submit a concern</p>
+                <p class="mk-label">Your identity</p>
+                <div class="mk-radio"><span>Name and contact</span><span class="on">Stay anonymous</span></div>
+                <p class="mk-label">Topic</p>
+                <div class="mk-field" style="justify-content:space-between">Environmental <span>⌄</span></div>
+                <p class="mk-label">What happened?</p>
+                <div class="mk-field area">Describe your concern…</div>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">03 · A reference you can keep</span>
+              <h3>Every complaint ends with a reference number, even an anonymous one.</h3>
+              <p>A complaint that goes into a void feels unheard. The confirmation gives a reference number and says what happens next. An optional one-time email address lets anonymous reporters get a reply without sharing their identity. The form also asks whether the issue was raised before, which helps the team link it to earlier reports.</p>
+            </div>
+            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+              <div class="mk mk-panel">
+                <div class="mk-center">
+                  <span class="mk-check"></span>
+                  <p class="mk-h">Concern submitted</p>
+                  <p class="mk-p">A team member will reply by email as soon as possible.</p>
+                  <div class="mk-ref">Reference · 1234567</div>
+                  <span class="mk-btn ghost">Go back</span>
+                </div>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">04 · The widget belongs to the client</span>
+              <h3>Organisations can make the widget look like their own site, within limits.</h3>
+              <p>The widget lives on someone else's website, so it has to look like it belongs there. Admins set five colours, each labelled with where it appears, and upload a logo and chat icon. Fonts come from a short approved list so the widget renders the same on every device. Admins also edit the launcher label, the greeting and the complaint categories.</p>
+            </div>
+            <figure class="stage rv" data-d="80" style="margin:0">
+              <div class="mk mk-app" style="grid-template-columns:96px 1fr">
+                <div class="mk-side"><span class="logo"></span><i>Dashboard</i><i class="on">Widget</i><i>Concerns</i></div>
+                <div class="mk-main">
+                  <p class="mk-h">Brand colours</p>
+                  <div class="mk-set"><div><b>Primary</b><span>Main actions and buttons</span></div><div class="mk-sw"><i style="background:#3d3d3a"></i><em>Select</em></div></div>
+                  <div class="mk-set"><div><b>Background</b><span>Chat window</span></div><div class="mk-sw"><i style="background:#141413"></i><em>Select</em></div></div>
+                  <div class="mk-set"><div><b>Text</b><span>Messages and headings</span></div><div class="mk-sw"><i style="background:#bcbab3"></i><em>Select</em></div></div>
+                  <div class="mk-set"><div><b>Font</b><span>From the approved list</span></div><div class="mk-select">Source Sans</div></div>
+                  <div class="mk-set"><div><b>Categories</b><span>Shown in the form</span></div><div class="mk-pills"><i>Environmental</i><i class="add">+ Add</i></div></div>
+                </div>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">05 · Stay out of the way</span>
+              <h3>Minimised by default, full screen when someone needs it.</h3>
+              <p>The widget sits on top of the project's own content. It starts as a small launcher and opens into a compact panel. People writing a long complaint can expand it to a wider view and shrink it back when they're done.</p>
+            </div>
+            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+              <div style="width:100%;max-width:360px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end">
+                <div class="mk mk-panel" style="max-width:none;padding:12px">
+                  <div class="mk-head" style="margin-bottom:8px"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
+                  <div class="mk-field area" style="height:80px">Expanded view for longer reports…</div>
+                </div>
+                <span class="mk mk-ava" style="width:40px;height:40px;background:#141413"><i></i></span>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">06 · One home for the account</span>
+              <h3>Products, training, support and history share one sidebar.</h3>
+              <p>The client sells several tools and courses, so the account hub puts them all in one sidebar. The activity log can be filtered by date range, product and activity type, so a user can find a past action without scrolling through everything.</p>
+            </div>
+            <figure class="stage rv" data-d="80" style="margin:0">
+              <div class="mk mk-app" style="grid-template-columns:96px 1fr">
+                <div class="mk-side"><span class="logo"></span><i>Products</i><i>Marketplace</i><i>Training</i><i>Support</i><i class="on">Activity</i></div>
+                <div class="mk-main">
+                  <p class="mk-h">Activity log</p>
+                  <div class="mk-filters"><span class="mk-select">Last month</span><span class="mk-select">Product</span></div>
+                  <div class="mk-table">
+                    <div><span>Date</span><span>Activity</span><span>Product</span></div>
+                    <div><span>13 Oct</span><span>Completed module</span><span>Training</span></div>
+                    <div><span>12 Oct</span><span>Added a user</span><span>Products</span></div>
+                    <div><span>10 Oct</span><span>Renewed plan</span><span>Billing</span></div>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">03</span><h2>What I'd do next</h2></div>
+        <div class="prose">
+          <p class="rv">These come from reviewing the final screens, not from user testing.</p>
+          <ul>
+            <li class="rv"><span class="mono">→</span><span><b>Test with community members.</b> The people most likely to complain may read English as a second language or use a low-end phone. I'd test the complaint flow with them before anything else.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Guard contrast when admins pick colours.</b> Clients choose their own colours, so the panel should warn them when text and background fall below WCAG AA.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Let people follow up.</b> A reporter can't yet check on a complaint with their reference number. That's the next screen I'd design.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">04</span><h2>Reflection</h2></div>
+        <div class="prose">
+          <p class="big rv">The hardest part wasn't the AI. It was designing for someone who is anxious, opens this once, and needs to trust it on the first try.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap next-cs">
+      <span class="mono">Next case study</span>
+      <a href="signage.html">A content platform for business screens <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+
+  </main>
+
+  <footer class="fn-contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Say hi.</h2>
+    <p class="fn-mail"><a class="mail" href="mailto:sharmistha2002debnath@gmail.com">sharmistha2002debnath@gmail.com</a> <button type="button" class="cta c-coral fn-copy" data-copy="sharmistha2002debnath@gmail.com" aria-label="Copy email address">Copy</button> <span class="copied" aria-live="polite"></span></p>
+    <p class="fn-links">
+      <a class="cta c-coral" href="https://www.linkedin.com/in/sharmisthadebnath/" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+      <a class="cta c-coral" href="https://www.behance.net/sharmisdebnath2" target="_blank" rel="noopener">Behance <span class="arr" aria-hidden="true">↗</span></a>
+      <a href="../index.html#work">All work</a>
+      <a href="#main">Back to top ↑</a>
+    </p>
+    <div class="fn-foot">
+      <span>© <span data-year>2026</span> Sharmistha Debnath</span>
+      <span aria-hidden="true">It's <b data-clock>--:--</b> in Kolkata</span>
+    </div>
+  </footer>
+
+  <div class="fn-cursor" aria-hidden="true" hidden>
+    <svg class="pen" viewBox="0 0 40 40"><path d="M4 4 L9.5 18.5 L28 37 Q31 39 33.5 36.5 L36.5 33.5 Q39 31 37 28 L18.5 9.5 Z" fill="#fdfaf2" stroke="#1d2116" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4 L9.5 18.5 L18.5 9.5 Z" fill="#e9c98a" stroke="#1d2116" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4 L6.6 10.8 L10.8 6.6 Z" fill="#1d2116"/><path d="M25 34 L34 25" stroke="#1d2116" stroke-width="1.6"/></svg>
+    <span class="look">Look closer</span>
+  </div>
+
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
