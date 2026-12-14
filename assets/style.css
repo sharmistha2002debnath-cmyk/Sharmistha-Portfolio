@@ -1408,3 +1408,84 @@ body.nbook::before { opacity: .35; }
   .nb-left { background-image: none; }
   .nb .fn-foot > span[aria-hidden="true"] { display: none; }
 }
+
+/* ===== v31: Sora headings, hero toy, magnifier + ladybug cursor ===== */
+:root { --head: "Sora", var(--sans); }
+:where(h1, h2, h3):not(.hand), .nb-name, .fn-name { font-family: var(--head); }
+.fn-hero h1 { letter-spacing: -0.04em; font-weight: 700; }
+.nb .fn-hero h1 { font-size: clamp(36px, 4.2vw, 60px); max-width: 11em; line-height: 1.04; }
+.fn-head h2, .fn-contact h2 { font-weight: 700; letter-spacing: -0.045em; }
+.fn-tiles .fn-entry h3, .fn-trail b { letter-spacing: -0.02em; }
+.nb-name { font-weight: 700; letter-spacing: -0.04em; }
+
+/* hero toy */
+.toy { position: relative; padding: 26px 26px 22px; display: grid; gap: 14px; justify-items: center; }
+.toy-hint { margin: 0; font-size: 24px; color: var(--ink); text-align: center; }
+.toy-screen { width: min(100%, 300px); background: #fff; border: 2px solid var(--ink); border-radius: 22px; padding: 16px 16px 18px; box-shadow: 0 12px 24px -18px rgba(29,33,22,.5); }
+.toy-top { display: flex; gap: 5px; margin-bottom: 12px; }
+.toy-top i { width: 7px; height: 7px; border-radius: 50%; background: rgba(29,33,22,.25); }
+.toy-h { margin: 0 0 8px; font: 700 18px/1.2 var(--head); letter-spacing: -0.02em; }
+.toy-lines { display: grid; gap: 6px; margin-bottom: 14px; }
+.toy-lines i { height: 6px; border-radius: 3px; background: rgba(29,33,22,.12); }
+.toy-lines i:last-child { width: 65%; }
+.toy-btns { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.toy-btns button { position: relative; width: 100%; min-height: 44px; padding: 6px 8px; border: 1.5px solid var(--ink); border-radius: 10px; background: #fffaf0; color: var(--ink);
+  font: 500 14px/1.15 var(--sans); cursor: pointer; transition: transform 160ms var(--ease), background-color 160ms; }
+.toy-btns li:nth-child(odd) button { transform: rotate(-1deg); }
+.toy-btns li:nth-child(even) button { transform: rotate(1deg); }
+.toy-btns li:nth-child(1) button { background: var(--sky); }
+.toy-btns li:nth-child(2) button { background: var(--pink); }
+.toy-btns li:nth-child(3) button { background: var(--sun); }
+.toy-btns li:nth-child(4) button { background: var(--mint); }
+.toy-btns li:nth-child(5) button { background: var(--peach); }
+.toy-btns button:hover { transform: rotate(0) scale(1.04); }
+.toy-btns button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* crossed out, then folded away */
+.toy-btns li.gone button { cursor: default; animation: toyOut 420ms var(--ease) forwards; }
+.toy-btns li.gone button::after { content: ""; position: absolute; left: 6%; right: 6%; top: 50%; height: 3px; background: var(--ink); border-radius: 2px; transform: rotate(-8deg) scaleX(0); transform-origin: left; animation: toyStrike 200ms var(--ease) forwards; }
+@keyframes toyStrike { to { transform: rotate(-8deg) scaleX(1); } }
+@keyframes toyOut { 0%, 45% { opacity: 1; } 100% { opacity: 0; transform: scale(.8) rotate(-6deg); } }
+/* the one that survives */
+.toy-btns li.keep { grid-column: 1 / -1; }
+.toy-btns li.keep button { min-height: 52px; background: var(--ink) !important; color: #fffaf0; font: 700 17px/1 var(--head); border-radius: 999px; transform: none; animation: toyWin 500ms var(--ease); }
+@keyframes toyWin { 0% { transform: scale(.9); } 60% { transform: scale(1.06); } 100% { transform: scale(1); } }
+.toy.cheer .toy-btns li.keep button { animation: toyWin 400ms var(--ease); }
+.toy-status { margin: 0; font-size: 15px; color: var(--muted); text-align: center; min-height: 1.4em; }
+.toy-done { position: absolute; right: 14px; bottom: 58px; margin: 0; padding: 4px 12px; background: var(--pink); border: 1.5px solid var(--ink); border-radius: 6px; font-size: 24px;
+  transform: rotate(-6deg) scale(0); transform-origin: center; transition: transform 300ms var(--ease) 200ms; }
+.toy.done .toy-done { transform: rotate(-6deg) scale(1); }
+.toy-reset { margin: 0; padding: 6px 4px; border: 0; background: none; color: var(--ink); font: 500 15px var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; min-height: 44px; }
+.toy-reset:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+@media (max-width: 420px) { .toy { padding: 20px 14px 16px; } .toy-done { right: 6px; bottom: 54px; font-size: 21px; } }
+@media (prefers-reduced-motion: reduce) {
+  .toy-btns li.gone button, .toy-btns li.gone button::after, .toy-btns li.keep button, .toy.cheer .toy-btns li.keep button { animation: none; }
+  .toy-btns li.gone button::after { transform: rotate(-8deg); }
+  .toy-done { transition: none; }
+}
+
+/* magnifier cursor (hotspot = lens centre) */
+.fn-cursor .lens { position: absolute; left: -16px; top: -16px; width: 44px; height: 44px; max-width: none; overflow: visible;
+  transform-origin: 16px 16px; transform: scale(var(--s, 1)); transition: transform 180ms var(--ease); }
+.fn-cursor .pen { display: none; }
+.fn-cursor.hover { --s: 1.25; }
+.fn-cursor.looking { --s: 1.7; }
+.fn-cursor.press { --s: .85; }
+.fn-cursor .look { left: 30px; top: 26px; }
+.fn-bug { position: fixed; left: 0; top: 0; z-index: 9998; width: 20px; height: 24px; pointer-events: none; opacity: 0; transition: opacity 300ms;
+  transform: translate3d(-200px, -200px, 0); transform-origin: 10px 12px; }
+.fn-bug svg { display: block; width: 20px; height: 24px; max-width: none; }
+.track, .ink-burst { display: none !important; }
+.toy-done { position: static; display: none; transform: rotate(-4deg); transition: none; }
+.toy.done .toy-done { display: inline-block; transform: rotate(-4deg); animation: toyStamp 360ms var(--ease) 150ms both; }
+@keyframes toyStamp { from { transform: rotate(-4deg) scale(0); } to { transform: rotate(-4deg) scale(1); } }
+.toy.done .toy-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .toy.done .toy-done { animation: none; } }
+
+/* ===== v32: dotted notebook paper ===== */
+.nb-page, .nb-left {
+  background-image: radial-gradient(circle, rgba(29,33,22,.2) 1.15px, transparent 1.6px);
+  background-size: 22px 22px; background-position: 11px 11px;
+}
+@media (min-width: 1100px) { .nb-left { background-image: radial-gradient(circle, rgba(29,33,22,.2) 1.15px, transparent 1.6px); } }
+/* text-heavy blocks sit on plain paper so the dots never run behind small text */
+.nb .fn-tiles .fn-entry, .nb #words figure, .toy, .hb-stage { background-color: #fffaf0; }
