@@ -957,7 +957,7 @@ a.stk:active, button.stk:active { transform: translateY(0); box-shadow: var(--st
   --bg: #f6f1e6; --surface: #efe9dc; --surface-2: #e8e1d2;
   --ink: #1d2116; --muted: #56584c; --faint: #686a5d; --grey-head: #56584c;
   --line: #ddd5c4; --line-strong: #c9c0ac;
-  --hand: "Kalam", cursive;
+  --hand: "Zeyada", cursive;
   --mark: #f2d36e;
   --c-sage: #c9d3b6; --c-ochre: #e9c98a; --c-clay: #e6b9a3; --c-blue: #b9cad6;
 }
@@ -1717,3 +1717,23 @@ body.fn {
 .fn-bring .tag { font-size: 18px; transform: none; }
 .fn-hero h1 { max-width: 17em; }
 .fn-hero .fn-sub { max-width: 36em; }
+
+/* ── v38: one-column hero, Zeyada handwriting (thin and small, so sizes go up) ── */
+.fn-hero { display: block !important; padding-top: 96px; padding-bottom: 96px; }
+@media (min-width: 1000px) { .fn-hero { padding-top: 128px; padding-bottom: 120px; } }
+.fn-hero-text { max-width: 720px; }
+.fn-hi.hand { margin: 0 0 6px; font-size: clamp(30px, 3vw, 38px); line-height: 1.1; color: #1d2116; }
+.fn-hero h1 { max-width: none; }
+.fn .hand, .hand { font-weight: 400 !important; font-synthesis: none; letter-spacing: 0.01em; }
+.fn-aside { font-size: 27px; }
+.fn-meta .hand { font-size: 26px; transform: none; }
+.fn-tiles .fn-note { font: 400 25px/1 var(--hand); background: none; padding: 0; transform: rotate(-3deg); }
+.fn-polaroid figcaption { font-size: 27px; }
+.fn-trail .yr { font-size: 27px; }
+.fn-trail .here { font-size: 22px; padding: 0 6px; }
+.fn-bring .tag { font-size: 26px; }
+.film-cap b { font-family: var(--head); }
+.fn-head { display: flex !important; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
+.fn-meta { gap: 10px !important; }
+@media (min-width: 1000px) { .fn-hero { padding-bottom: 72px; } }
+.fn-hero { min-height: 0 !important; }
