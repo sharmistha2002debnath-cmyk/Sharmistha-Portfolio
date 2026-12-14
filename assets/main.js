@@ -154,7 +154,7 @@
     } else { auto = false; show(0); }
   }
 
-  /* Magnifier cursor with a trail of squares on the dot grid. Mouse/trackpad only;
+  /* Magnifier cursor with a trail of squares on the graph-paper grid. Mouse/trackpad only;
      with reduced motion the normal cursor stays. ---------------------- */
   const lensEl = document.querySelector(".fn-cursor");
   if (lensEl && fine && !reduce) {
@@ -164,14 +164,14 @@
     const trail = document.createElement("div");
     trail.className = "sq-trail"; trail.setAttribute("aria-hidden", "true");
     document.body.appendChild(trail);
-    const tones = ["#943939", "#ffb38a", "#ffd45c", "#ffb6d3"];
+    const tones = ["#1d2116", "#a8604f", "#c99a90", "#d4b26a", "#9fb08f"];
     let lastCell = "", tone = 0;
     const drop = (px, py) => {
-      const cx = Math.floor(px / 22), cy = Math.floor(py / 22), key = cx + ":" + cy;
+      const cx = Math.floor(px / 12), cy = Math.floor(py / 12), key = cx + ":" + cy;
       if (key === lastCell) return;
       lastCell = key;
       const sq = document.createElement("i");
-      sq.style.left = (cx * 22 + 5.5) + "px"; sq.style.top = (cy * 22 + 5.5) + "px";
+      sq.style.left = (cx * 12) + "px"; sq.style.top = (cy * 12) + "px";
       sq.style.background = tones[tone++ % tones.length];
       sq.addEventListener("animationend", () => sq.remove());
       trail.appendChild(sq);
