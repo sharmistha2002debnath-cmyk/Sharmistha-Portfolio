@@ -1736,7 +1736,47 @@ body.fn {
 .fn-head { display: flex !important; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
 .fn-meta { gap: 10px !important; }
 @media (min-width: 1000px) { .fn-hero { padding-bottom: 72px; } }
-.fn-hero { min-height: 0 !important; }
+
 /* v39: "What I bring" back to the highlighted style */
 .fn-bring p, .fn-bring span:not(.tag) { font-size: 21px !important; line-height: 1.5; }
 .fn-bring .circ { outline-width: 2px; }
+
+/* ── v40: graph paper in the navbar too, lighter grid, full-height centred hero, desk scene ── */
+body.fn, .fn-bar {
+  background-color: #fcfbf7 !important;
+  background-image:
+    linear-gradient(rgba(29,33,22,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.04) 1px, transparent 1px),
+    linear-gradient(rgba(29,33,22,.022) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.022) 1px, transparent 1px) !important;
+  background-size: 48px 48px, 48px 48px, 12px 12px, 12px 12px !important;
+  background-attachment: fixed !important;
+}
+.fn-bar { backdrop-filter: none; box-shadow: none; border-bottom: 0; }
+.fn-hero { position: relative; display: flex !important; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); padding: 48px 0 190px !important; }
+.fn-hero-text { max-width: 760px; margin: 0 auto; }
+.fn-hero .fn-sub { margin-left: auto; margin-right: auto; }
+.hero-scene { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); width: 400px; max-width: calc(100% - 2 * var(--gutter)); }
+.desk-scene { display: block; width: 100%; height: auto; }
+@media (max-width: 520px) { .hero-scene { width: 300px; } .fn-hero { padding-bottom: 150px !important; } }
+
+/* subtle loops, pixel-stepped; nothing moves with reduced motion */
+.sc-blk1, .sc-blk2, .sc-blk3, .sc-hand2, .sc-steam2 { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .sc-cloud1 { animation: scDrift 48s steps(12) infinite alternate; }
+  .sc-cloud2 { animation: scDrift2 40s steps(8) infinite alternate; }
+  .sc-blk1 { animation: scBlk1 9s steps(1) infinite; }
+  .sc-blk2 { animation: scBlk2 9s steps(1) infinite; }
+  .sc-blk3 { animation: scBlk3 9s steps(1) infinite; }
+  .sc-hand1 { animation: scTap 0.9s steps(1) infinite; }
+  .sc-hand2 { animation: scTap 0.9s steps(1) infinite reverse; }
+  .sc-steam1 { animation: scTap 1.6s steps(1) infinite; }
+  .sc-steam2 { animation: scTap 1.6s steps(1) infinite reverse; }
+}
+@media (prefers-reduced-motion: reduce) { .sc-blk1, .sc-blk2, .sc-blk3 { opacity: 1; } }
+@keyframes scDrift { to { transform: translateX(12px); } }
+@keyframes scDrift2 { to { transform: translateX(-8px); } }
+@keyframes scTap { 0% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes scBlk1 { 0% { opacity: 0; } 15% { opacity: 1; } 90% { opacity: 0; } }
+@keyframes scBlk2 { 0% { opacity: 0; } 35% { opacity: 1; } 90% { opacity: 0; } }
+@keyframes scBlk3 { 0% { opacity: 0; } 55% { opacity: 1; } 90% { opacity: 0; } }
+.fn-hero { min-height: calc(100vh - 72px) !important; min-height: calc(100svh - 72px) !important; }
