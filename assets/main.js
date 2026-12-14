@@ -239,13 +239,14 @@
   var frames = box.querySelectorAll("[data-frame]");
   var shots = box.querySelectorAll("[data-shot]");
   var print = box.querySelector(".film-print");
-  var cur = 0;
+  var cur = -1;
   function show(n) {
     if (n === cur) return;
     cur = n;
     frames.forEach(function (f, k) { f.setAttribute("aria-pressed", k === n ? "true" : "false"); });
     shots.forEach(function (s, k) { s.hidden = k !== n; s.classList.toggle("pop", k === n); });
     print.setAttribute("data-at", String(n));
+    print.hidden = false;
   }
   frames.forEach(function (f, k) {
     f.addEventListener("click", function () { show(k); });
