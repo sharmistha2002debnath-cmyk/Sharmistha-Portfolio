@@ -154,33 +154,16 @@
     } else { auto = false; show(0); }
   }
 
-  /* Magnifier cursor with a trail of squares on the graph-paper grid. Mouse/trackpad only;
+  /* Small pencil cursor. Mouse/trackpad only;
      with reduced motion the normal cursor stays. ---------------------- */
   const lensEl = document.querySelector(".fn-cursor");
   if (lensEl && fine && !reduce) {
     lensEl.hidden = false;
     root.classList.add("has-pen");
     let x = -200, y = -200;
-    const trail = document.createElement("div");
-    trail.className = "sq-trail"; trail.setAttribute("aria-hidden", "true");
-    document.body.appendChild(trail);
-    const tones = ["#1d2116", "#a8604f", "#c99a90", "#d4b26a", "#9fb08f"];
-    let lastCell = "", tone = 0;
-    const drop = (px, py) => {
-      const cx = Math.floor(px / 12), cy = Math.floor(py / 12), key = cx + ":" + cy;
-      if (key === lastCell) return;
-      lastCell = key;
-      const sq = document.createElement("i");
-      sq.style.left = (cx * 12) + "px"; sq.style.top = (cy * 12) + "px";
-      sq.style.background = tones[tone++ % tones.length];
-      sq.addEventListener("animationend", () => sq.remove());
-      trail.appendChild(sq);
-      if (trail.childElementCount > 40) trail.firstElementChild.remove();
-    };
     addEventListener("pointermove", (e) => {
       if (e.pointerType !== "mouse") return;
       x = e.clientX; y = e.clientY;
-      drop(x, y);
       lensEl.style.opacity = "1";
       lensEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       const tgt = e.target instanceof Element ? e.target : null;
