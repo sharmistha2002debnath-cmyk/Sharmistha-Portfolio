@@ -213,6 +213,7 @@
     i = (n + slides.length) % slides.length;
     slides.forEach(function (s, k) { s.hidden = k !== i; s.classList.toggle("is-on", k === i); });
     num.textContent = "0" + (i + 1);
+    box.setAttribute("data-tone", String(i + 1));
     text.innerHTML = '<h3 class="hand">' + data[i][0] + "</h3><p>" + data[i][1] + "</p>";
   }
   box.querySelector("[data-hb-next]").addEventListener("click", function () { show(i + 1); });

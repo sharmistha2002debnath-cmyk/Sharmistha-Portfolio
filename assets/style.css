@@ -1251,3 +1251,75 @@ html.has-pen input, html.has-pen textarea { cursor: text; }
 .fn-meta .hand { font-size: 26px; line-height: 1; color: var(--ink); transform: rotate(-3deg); display: inline-block; }
 .fn-tiles .fn-entry-text { gap: 8px; }
 .fn-tiles .fn-entry p:not(.fn-meta) { margin-bottom: 10px; }
+
+/* ===== v29: colour-blocked pages =====
+   Ink text on every field (all >= 9:1). Red stays the only button colour. */
+:root {
+  --sun: #ffd45c; --sky: #8fd3f4; --pink: #ffb6d3; --mint: #a8e4b8; --peach: #ffb38a;
+  --mark: var(--sun);
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='28'%3E%3Cpath d='M0 28 V15 Q15 3 30 12 T60 13 T90 10 T120 15 V28 Z'/%3E%3C/svg%3E");
+}
+html, body { overflow-x: clip; }
+
+/* every section paints its own full-width field and a wavy top edge */
+.fn-hero, .fn-sec, .fn-contact { --sec: var(--bg); position: relative; background: var(--sec);
+  border-image: conic-gradient(var(--sec) 0 0) fill 0 / / 0 100vmax;
+  transition: background-color 450ms var(--ease); }
+.fn-sec::before, .fn-contact::before { content: ""; position: absolute; left: 50%; top: -26px; width: 100vw; height: 28px;
+  transform: translateX(-50%); background: var(--sec); pointer-events: none;
+  -webkit-mask: var(--wave) repeat-x 0 100% / 120px 28px; mask: var(--wave) repeat-x 0 100% / 120px 28px;
+  transition: background-color 450ms var(--ease); }
+.fn-contact { margin-top: 0; --sec: var(--ink); }
+
+.fn-hero { --sec: var(--sun); --mark: var(--pink); }
+#about   { --sec: var(--pink); --mark: var(--sun); }
+#words   { --sec: var(--mint); }
+#hobbies { --sec: var(--peach); }
+#hobbies[data-tone="2"] { --sec: var(--sky); }
+#hobbies[data-tone="3"] { --sec: var(--pink); }
+
+/* darker secondary text on colour so it stays above 4.5:1 */
+.fn-hero, #about, #words, #hobbies { --muted: #3d3f35; --faint: #3d3f35; --line-strong: rgba(29,33,22,.35); }
+.fn-hero .fn-sub, .fn-hero .fn-open, #about .org, #words figcaption, #hobbies .hb-copy p, #hobbies .hb-count, .fn-aside { color: var(--muted) !important; }
+
+/* hero */
+.fn-hero .hl-mark { background: linear-gradient(transparent 12%, var(--pink) 12%, var(--pink) 88%, transparent 88%) !important; }
+.sk .sticky rect { fill: var(--pink) !important; }
+.fn-open .dot { background: var(--ink); }
+
+/* work tiles: each project owns one colour */
+.fn-tiles .fn-entry:nth-child(1) .fn-vis { background: var(--sky); }
+.fn-tiles .fn-entry:nth-child(2) .fn-vis { background: var(--pink); }
+.fn-tiles .fn-entry:nth-child(3) .fn-vis { background: var(--mint); }
+.fn-tiles .fn-entry:nth-child(4) .fn-vis { background: var(--peach); }
+.fn-tiles .fn-entry { background: #fffaf0; }
+.fn-tiles .fn-entry.is-draft { background: transparent; }
+.fn-vis .mk-panel { background: var(--ink) !important; }
+.fn-tiles .fn-entry:hover .fn-vis .mk, .fn-tiles .fn-entry:hover .fn-vis .dd { transform: rotate(-1.5deg) scale(1.03); }
+.fn-vis .dd { transition: transform 500ms var(--ease); }
+
+/* about on pink: the polaroid and trail markers pop */
+#about .fn-trail li::before { filter: none; }
+#about .fn-trail .here { background: var(--sun); }
+
+/* what I bring: highlights in sun on cream */
+.fn-bring .hl { background: linear-gradient(transparent 55%, var(--sun) 55%, var(--sun) 92%, transparent 92%); }
+
+/* kind words on mint: quotes as paper slips */
+#words .fn-quotes figure, #words figure { background: #fffaf0; border: 1.5px solid var(--ink); border-radius: 12px; padding: 24px 26px; margin: 0; }
+#words .cta { margin-top: 8px; }
+
+/* hobbies: stage stays paper, field changes per hobby */
+.hb-stage { background-color: #fffaf0; border-color: var(--ink); }
+
+/* footer */
+.fn-contact h2 .pop { color: var(--sun); }
+.fn-mail .mail { background: linear-gradient(var(--sun), var(--sun)) 0 100% / 100% 3px no-repeat !important; }
+
+/* buttons keep red on every field, with an ink outline for edge contrast */
+.cta { border-color: var(--ink); }
+.fn-contact .cta { border-color: #f6f1e6; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fn-hero, .fn-sec, .fn-contact, .fn-sec::before { transition: none; }
+}
