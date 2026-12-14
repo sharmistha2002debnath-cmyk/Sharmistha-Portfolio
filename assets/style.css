@@ -1737,3 +1737,6 @@ body.fn {
 .fn-meta { gap: 10px !important; }
 @media (min-width: 1000px) { .fn-hero { padding-bottom: 72px; } }
 .fn-hero { min-height: 0 !important; }
+/* v39: "What I bring" back to the highlighted style */
+.fn-bring p, .fn-bring span:not(.tag) { font-size: 21px !important; line-height: 1.5; }
+.fn-bring .circ { outline-width: 2px; }
