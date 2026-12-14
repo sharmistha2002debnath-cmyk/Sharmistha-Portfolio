@@ -1697,3 +1697,23 @@ body.fn {
 .fn-bring .circ { outline: 1.5px solid #a8604f; outline-offset: 2px; }
 .sq-trail { z-index: 0; }
 #main, .fn-contact { position: relative; z-index: 1; }
+
+/* ── v37: denser, lighter graph paper; simpler hero and copy ── */
+body.fn {
+  background-color: #fcfbf7;
+  background-image:
+    linear-gradient(rgba(29,33,22,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.055) 1px, transparent 1px),
+    linear-gradient(rgba(29,33,22,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.03) 1px, transparent 1px);
+  background-size: 48px 48px, 48px 48px, 12px 12px, 12px 12px;
+}
+.fn-bar { background: rgba(252,251,247,.95); }
+.fn-hero h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 1.15; max-width: 14em; margin: 0; }
+.fn-hero .fn-sub { margin-top: 16px; font-size: 16px; max-width: 30em; }
+.fn-cta { margin-top: 24px; }
+.fn-head { display: block; }
+.fn-meta { gap: 0; }
+.fn-tiles .fn-note { font: 500 12px/1 var(--sans); transform: none; padding: 6px 8px; background: #fffefa; color: #1d2116; letter-spacing: .02em; }
+.fn-bring p, .fn-bring span:not(.tag) { font-size: 18px !important; line-height: 1.55; }
+.fn-bring .tag { font-size: 18px; transform: none; }
+.fn-hero h1 { max-width: 17em; }
+.fn-hero .fn-sub { max-width: 36em; }
