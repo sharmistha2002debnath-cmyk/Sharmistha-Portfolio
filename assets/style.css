@@ -1546,3 +1546,53 @@ body.fn::before { display: none; }
 .fn-tiles .fn-note { font-size: 19px; }
 .fn-polaroid figcaption { font-size: 21px; }
 .hb-copy h3.hand { font-size: clamp(38px, 4.6vw, 56px); font-weight: 700; }
+
+/* ── v35: hobby film strip + square cursor trail ─────────────────── */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.film { --fw: 176px; --fh: 132px; --gap: 10px; position: relative; }
+.film-strip { list-style: none; margin: 0; padding: 22px 34px 22px 46px; display: inline-flex; gap: var(--gap); max-width: 100%;
+  background-color: var(--ink);
+  background-image: radial-gradient(circle at 50% 50%, #fbf7ef 0 3.2px, transparent 3.6px), radial-gradient(circle at 50% 50%, #fbf7ef 0 3.2px, transparent 3.6px);
+  background-size: 16px 22px, 16px 22px; background-position: 0 0, 0 100%; background-repeat: repeat-x;
+  border-radius: 6px 0 0 6px; transform: rotate(-1.2deg); position: relative;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 14%, 100% 28%, calc(100% - 10px) 42%, 100% 56%, calc(100% - 10px) 70%, 100% 84%, calc(100% - 10px) 100%, 0 100%); }
+.film-strip::before { content: ""; position: absolute; left: 12px; top: 22px; bottom: 22px; width: 20px; border-radius: 3px;
+  background: repeating-linear-gradient(180deg, #fbf7ef 0 3px, transparent 3px 9px); opacity: .5; }
+.film-strip li { margin: 0; }
+.film-frame { display: block; width: var(--fw); height: var(--fh); padding: 0; border: 0; border-radius: 3px; cursor: pointer; overflow: hidden;
+  transition: transform 180ms var(--ease), box-shadow 180ms var(--ease); }
+.film-frame svg { display: block; width: 100%; height: 100%; }
+.film-frame.t-sun { background: #ffe9a6; } .film-frame.t-peach { background: #ffd4bd; } .film-frame.t-mint { background: #cdeed6; }
+.film-frame[aria-pressed="true"] { transform: translateY(-4px) scale(1.04); box-shadow: 0 0 0 3px var(--coral), 0 0 0 5px #fbf7ef; }
+.film-frame:hover { transform: translateY(-4px); }
+.film-frame:focus-visible { outline: 3px solid #fbf7ef; outline-offset: 3px; }
+.film-hint { margin: 14px 0 0 46px; font-size: 19px; color: var(--muted); }
+.film-print { --at: 0; margin: 18px 0 0 calc(46px + var(--at) * (var(--fw) + var(--gap)) - 40px); width: min(440px, 100%); padding: 12px 12px 14px;
+  background: #fffdf7; border: 1.5px solid var(--ink); border-radius: 6px; box-shadow: 5px 5px 0 var(--ink); transform: rotate(1.2deg);
+  transition: margin-left 260ms var(--ease); }
+.film-print[data-at="0"] { --at: 0; } .film-print[data-at="1"] { --at: 1; } .film-print[data-at="2"] { --at: 2; }
+.film-print svg { display: block; width: 100%; height: auto; border-radius: 3px; background: #fbf7ef; }
+.film-shot.pop { animation: filmPop 260ms var(--ease) both; }
+@keyframes filmPop { from { opacity: 0; transform: translateY(-8px) rotate(-2deg); } to { opacity: 1; transform: none; } }
+.film-cap { margin: 10px 4px 0; font-size: 15px; line-height: 1.45; color: var(--ink); }
+.film-cap b { font-size: 22px; font-weight: 700; margin-right: 6px; }
+@media (max-width: 760px) {
+  .film { --fw: calc((100vw - 2 * var(--gutter) - 70px - 2 * var(--gap)) / 3); --fh: calc(var(--fw) * .75); }
+  .film-strip { padding: 18px 26px 18px 30px; }
+  .film-strip::before { left: 8px; width: 14px; top: 18px; bottom: 18px; }
+  .film-hint { margin-left: 30px; }
+  .film-print { margin-left: 0; width: 100%; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film-frame, .film-print { transition: none; } .film-shot.pop { animation: none; }
+  .film-frame[aria-pressed="true"], .film-frame:hover { transform: none; }
+}
+/* square trail: drops tiles on the 22px dot grid behind the lens */
+.sq-trail { position: fixed; inset: 0; pointer-events: none; z-index: 9990; }
+.sq-trail i { position: absolute; width: 11px; height: 11px; animation: sqFade 900ms linear forwards; }
+@keyframes sqFade { 0% { opacity: .95; } 100% { opacity: 0; transform: scale(.4); } }
+.fn-bug { display: none !important; }
+@media (min-width: 761px) {
+  .film { width: fit-content; margin: 0 auto; }
+  .film-print[data-at="2"] { margin-left: calc(100% - 420px); }
+}

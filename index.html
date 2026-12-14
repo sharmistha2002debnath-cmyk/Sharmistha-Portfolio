@@ -198,14 +198,29 @@
     </section>
 
     <!-- Off the clock -->
-    <section class="fn-sec fn-hobby" id="hobbies" data-pg="6" data-sec="hobbies" aria-labelledby="hobby-title" data-hobby>
+    <section class="fn-sec fn-hobby" id="hobbies" aria-labelledby="hobby-title" data-film>
       <div class="fn-head"><h2 id="hobby-title">Off the clock</h2><p class="hand fn-aside">three things I love</p></div>
-      <div class="hb-grid">
-        <div class="hb-stage">
-          <figure class="hb-slide is-on" data-slide aria-label="Hobby 1 of 3: Singing">
+      <div class="film">
+        <ul class="film-strip" aria-label="Hobbies. Choose a frame to see it.">
+            <li><button type="button" class="film-frame t-sun" data-frame="0" aria-pressed="true" aria-controls="film-print">
+              <svg viewBox="70 20 440 390" aria-hidden="true" focusable="false"><use href="#hb-art-1"/></svg>
+              <span class="visually-hidden">Singing</span>
+            </button></li>
+            <li><button type="button" class="film-frame t-peach" data-frame="1" aria-pressed="false" aria-controls="film-print">
+              <svg viewBox="70 20 440 390" aria-hidden="true" focusable="false"><use href="#hb-art-2"/></svg>
+              <span class="visually-hidden">Crime stories</span>
+            </button></li>
+            <li><button type="button" class="film-frame t-mint" data-frame="2" aria-pressed="false" aria-controls="film-print">
+              <svg viewBox="70 20 440 390" aria-hidden="true" focusable="false"><use href="#hb-art-3"/></svg>
+              <span class="visually-hidden">Food</span>
+            </button></li>
+        </ul>
+        <p class="film-hint hand" aria-hidden="true">pick a frame ↑</p>
+        <figure class="film-print" id="film-print" data-at="0" aria-live="polite">
+          <div class="film-shot" data-shot>
             <svg viewBox="0 0 520 420" role="img" aria-labelledby="hb1t"><title id="hb1t">Doodle of a retro microphone with music notes and handwritten notes</title>
               <defs><marker id="ah1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#28301C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-              <g class="hb-art">
+              <g class="hb-art" id="hb-art-1">
                 <ellipse cx="262" cy="384" rx="74" ry="13" fill="#1d2116"/>
                 <path d="M262 268 L262 380" stroke="#1d2116" stroke-width="8" stroke-linecap="round"/>
                 <path d="M196 168 Q194 272 262 272 Q330 272 328 168" fill="none" stroke="#1d2116" stroke-width="7" stroke-linecap="round"/>
@@ -231,11 +246,12 @@
                 <path d="M96 290 Q110 250 128 228" fill="none" stroke="#28301C" stroke-width="2" stroke-linecap="round" marker-end="url(#ah1)"/>
               </g>
             </svg>
-          </figure>
-          <figure class="hb-slide" data-slide aria-label="Hobby 2 of 3: Crime stories" hidden>
+            <p class="film-cap"><b class="hand">Singing</b> Any song, any time.</p>
+          </div>
+          <div class="film-shot" data-shot hidden>
             <svg viewBox="0 0 520 420" role="img" aria-labelledby="hb2t"><title id="hb2t">Doodle of headphones over a case file with a fingerprint and a magnifying glass</title>
               <defs><marker id="ah2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#28301C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-              <g class="hb-art">
+              <g class="hb-art" id="hb-art-2">
                 <g transform="rotate(-6 262 280)">
                   <path d="M140 196 L210 196 L224 180 L290 180 L290 196 L384 196 L384 368 L140 368 Z" fill="#ffb38a" stroke="#1d2116" stroke-width="3.5" stroke-linejoin="round"/>
                   <rect x="160" y="220" width="200" height="130" fill="#fffaf0" stroke="#1d2116" stroke-width="2"/>
@@ -260,11 +276,12 @@
                 <path d="M120 372 Q150 360 166 336" fill="none" stroke="#28301C" stroke-width="2" stroke-linecap="round" marker-end="url(#ah2)"/>
               </g>
             </svg>
-          </figure>
-          <figure class="hb-slide" data-slide aria-label="Hobby 3 of 3: Food" hidden>
+            <p class="film-cap"><b class="hand">Crime stories</b> Listening, not solving.</p>
+          </div>
+          <div class="film-shot" data-shot hidden>
             <svg viewBox="0 0 520 420" role="img" aria-labelledby="hb3t"><title id="hb3t">Doodle of a plate with a dumpling, a pizza slice and a taco, with handwritten notes</title>
               <defs><marker id="ah3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#28301C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-              <g class="hb-art">
+              <g class="hb-art" id="hb-art-3">
                 <ellipse cx="262" cy="300" rx="178" ry="66" fill="#fffaf0" stroke="#1d2116" stroke-width="3.5"/>
                 <ellipse cx="262" cy="298" rx="134" ry="46" fill="none" stroke="#1d2116" stroke-width="1.6" opacity=".5"/>
                 <path d="M112 196 L112 268 M100 196 L100 222 Q106 234 112 234 Q118 234 124 222 L124 196" fill="none" stroke="#1d2116" stroke-width="4" stroke-linecap="round" transform="rotate(-16 112 230)"/>
@@ -288,18 +305,9 @@
                 <path d="M300 396 Q270 390 256 368" fill="none" stroke="#28301C" stroke-width="2" stroke-linecap="round" marker-end="url(#ah3)"/>
               </g>
             </svg>
-          </figure>
-        </div>
-        <div class="hb-copy" aria-live="polite">
-          <p class="hb-count"><span data-hb-n>01</span> / 03</p>
-          <div data-hb-text>
-            <h3 class="hand">Singing</h3><p>Any song, any time.</p>
+            <p class="film-cap"><b class="hand">Food</b> Every cuisine, at least once.</p>
           </div>
-          <div class="hb-ctrl">
-            <button type="button" class="hb-prev" data-hb-prev aria-label="Previous hobby">&larr;</button>
-            <button type="button" class="cta c-coral" data-hb-next>Next hobby <span class="arr" aria-hidden="true">&rarr;</span></button>
-          </div>
-        </div>
+        </figure>
       </div>
     </section>
   </main>

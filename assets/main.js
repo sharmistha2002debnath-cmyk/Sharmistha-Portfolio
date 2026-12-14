@@ -174,9 +174,26 @@
       if (bugEl) bugEl.style.transform = `translate3d(${bx - 10}px, ${by - 12}px, 0) rotate(${ang.toFixed(1)}deg)`;
       if (d > 35) raf = requestAnimationFrame(loop);
     };
+    const trail = document.createElement("div");
+    trail.className = "sq-trail"; trail.setAttribute("aria-hidden", "true");
+    document.body.appendChild(trail);
+    const tones = ["#943939", "#ffb38a", "#ffd45c", "#ffb6d3"];
+    let lastCell = "", tone = 0;
+    const drop = (px, py) => {
+      const cx = Math.floor(px / 22), cy = Math.floor(py / 22), key = cx + ":" + cy;
+      if (key === lastCell) return;
+      lastCell = key;
+      const sq = document.createElement("i");
+      sq.style.left = (cx * 22 + 5.5) + "px"; sq.style.top = (cy * 22 + 5.5) + "px";
+      sq.style.background = tones[tone++ % tones.length];
+      sq.addEventListener("animationend", () => sq.remove());
+      trail.appendChild(sq);
+      if (trail.childElementCount > 40) trail.firstElementChild.remove();
+    };
     addEventListener("pointermove", (e) => {
       if (e.pointerType !== "mouse") return;
       x = e.clientX; y = e.clientY;
+      drop(x, y);
       if (bx < -100) { bx = x - 40; by = y + 30; }
       lensEl.style.opacity = "1"; if (bugEl) bugEl.style.opacity = "1";
       lensEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
@@ -230,29 +247,26 @@
   });
 })();
 
-/* Hobbies */
+/* Hobbies: film strip. Hover, focus or tap a frame to pull its print */
 (function () {
-  var box = document.querySelector("[data-hobby]");
+  var box = document.querySelector("[data-film]");
   if (!box) return;
-  var slides = box.querySelectorAll("[data-slide]");
-  var text = box.querySelector("[data-hb-text]");
-  var num = box.querySelector("[data-hb-n]");
-  var data = [
-    ["Singing", "Any song, any time."],
-    ["Crime stories", "Listening, not solving."],
-    ["Food", "Every cuisine, at least once."]
-  ];
-  var i = 0;
+  var frames = box.querySelectorAll("[data-frame]");
+  var shots = box.querySelectorAll("[data-shot]");
+  var print = box.querySelector(".film-print");
+  var cur = 0;
   function show(n) {
-    i = (n + slides.length) % slides.length;
-    slides.forEach(function (s, k) { s.hidden = k !== i; s.classList.toggle("is-on", k === i); });
-    num.textContent = "0" + (i + 1);
-    box.setAttribute("data-tone", String(i + 1));
-    document.dispatchEvent(new CustomEvent("hobby:change"));
-    text.innerHTML = '<h3 class="hand">' + data[i][0] + "</h3><p>" + data[i][1] + "</p>";
+    if (n === cur) return;
+    cur = n;
+    frames.forEach(function (f, k) { f.setAttribute("aria-pressed", k === n ? "true" : "false"); });
+    shots.forEach(function (s, k) { s.hidden = k !== n; s.classList.toggle("pop", k === n); });
+    print.setAttribute("data-at", String(n));
   }
-  box.querySelector("[data-hb-next]").addEventListener("click", function () { show(i + 1); });
-  box.querySelector("[data-hb-prev]").addEventListener("click", function () { show(i - 1); });
+  frames.forEach(function (f, k) {
+    f.addEventListener("click", function () { show(k); });
+    f.addEventListener("focus", function () { show(k); });
+    f.addEventListener("mouseenter", function () { show(k); });
+  });
 })();
 
 /* Notebook: desk colour, active index entry and tab follow the section in view */
