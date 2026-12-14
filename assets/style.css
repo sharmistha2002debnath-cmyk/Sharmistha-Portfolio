@@ -1780,3 +1780,12 @@ body.fn, .fn-bar {
 @keyframes scBlk2 { 0% { opacity: 0; } 35% { opacity: 1; } 90% { opacity: 0; } }
 @keyframes scBlk3 { 0% { opacity: 0; } 55% { opacity: 1; } 90% { opacity: 0; } }
 .fn-hero { min-height: calc(100vh - 72px) !important; min-height: calc(100svh - 72px) !important; }
+
+/* ── v41: pinned navbar, small-squares-only lighter grid, pixel pencil cursor ── */
+body.fn, .fn-bar {
+  background-image: linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px) !important;
+  background-size: 12px 12px !important;
+}
+.fn-bar { position: sticky !important; top: 0 !important; z-index: 60 !important; }
+.fn-cursor .lens { width: 24px !important; height: 24px !important; left: -1px !important; top: -23px !important; }
+.fn-cursor .look { left: 16px; top: 6px; }
