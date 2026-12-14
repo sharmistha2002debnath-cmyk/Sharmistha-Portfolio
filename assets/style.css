@@ -1489,3 +1489,45 @@ body.nbook::before { opacity: .35; }
 @media (min-width: 1100px) { .nb-left { background-image: radial-gradient(circle, rgba(29,33,22,.2) 1.15px, transparent 1.6px); } }
 /* text-heavy blocks sit on plain paper so the dots never run behind small text */
 .nb .fn-tiles .fn-entry, .nb #words figure, .toy, .hb-stage { background-color: #fffaf0; }
+
+/* ===== v33: neat dotted page (notebook devices removed) ===== */
+body.fn { background-color: #fbf7ef;
+  background-image: radial-gradient(circle, rgba(29,33,22,.18) 1.1px, transparent 1.6px);
+  background-size: 22px 22px; background-attachment: fixed; }
+body.fn::before { display: none; }
+.fn-bar { background: rgba(251,247,239,.92); }
+
+/* no colour bands or wavy edges; the footer keeps its dark full-width block */
+.fn-hero, .fn-sec { --sec: transparent; background: transparent; border-image: none; }
+#hobbies[data-tone] { --sec: transparent; }
+.fn-sec::before, .fn-contact::before { display: none; }
+.fn-hero, #about, #words, #hobbies { --muted: #56584c; }
+
+/* section headings: confident, not banner-sized */
+.fn-head h2 { font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; }
+.fn-head { margin-bottom: 32px; }
+
+/* hero: hand-written hello, one heading, one line, one button */
+.fn-hero { padding-top: 72px; padding-bottom: 88px; align-items: center; }
+@media (min-width: 1000px) { .fn-hero { grid-template-columns: 1.15fr .85fr; gap: 64px; padding-top: 112px; padding-bottom: 128px; } }
+.fn-hi { margin: 0 0 18px; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.25; }
+.fn-hi .hand { font-weight: 500; }
+.fn-hero .hl-mark { padding: 0 8px; background: linear-gradient(100deg, transparent 2%, rgba(255,182,211,.85) 4%, rgba(255,182,211,.7) 96%, transparent 98%) 0 58% / 100% 72% no-repeat !important; }
+.fn-hero h1 { font-size: clamp(30px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em; font-weight: 700; max-width: 15em; }
+.fn-hero .fn-sub { margin: 18px 0 0; font-size: 18px; line-height: 1.6; max-width: 34em; }
+.fn-cta { margin: 28px 0 0; }
+
+/* toy sits straight on the page, no paper card or tape */
+.toy { background: transparent !important; border: 0; box-shadow: none; transform: none; padding: 0; }
+.toy-hint { font-size: 26px; }
+.toy-btns li:nth-child(n) button { transform: none; }
+.toy-btns button:hover { transform: translateY(-1px); }
+
+/* about photo: straight, no tape */
+.fn-polaroid { transform: none !important; }
+
+/* availability line now lives in Say hi */
+.fn-avail { display: flex; align-items: baseline; gap: 10px; margin: 10px 0 26px; color: #e9e4d6; font-size: 16px; }
+.fn-avail .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sun); flex: none; transform: translateY(-1px); }
+.fn-contact .fn-avail { margin: 10px auto 26px; }
+.fn-contact h2 { font-size: clamp(48px, 9vw, 128px); }

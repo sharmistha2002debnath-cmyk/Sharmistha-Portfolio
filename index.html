@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Sora:wght@500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="fn nbook">
+<body class="fn">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="fn-bar">
@@ -24,30 +24,6 @@
     </nav>
   </header>
 
-  <div class="nb">
-    <aside class="nb-left" aria-label="Notebook index">
-      <p class="hand nb-of">field notes of</p>
-      <p class="nb-name">Sharmistha Debnath</p>
-      <p class="nb-role">UX designer, Kolkata</p>
-      <nav aria-label="Contents">
-        <ol class="nb-toc">
-          <li><a href="#main" data-toc="hello"><span>Hello</span><i aria-hidden="true"></i><b><span class="vh">page </span>1</b></a></li>
-          <li><a href="#work" data-toc="work"><span>Work</span><i aria-hidden="true"></i><b><span class="vh">page </span>2</b></a></li>
-          <li><a href="#about" data-toc="about"><span>About</span><i aria-hidden="true"></i><b><span class="vh">page </span>3</b></a></li>
-          <li><a href="#skills" data-toc="skills"><span>What I bring</span><i aria-hidden="true"></i><b><span class="vh">page </span>4</b></a></li>
-          <li><a href="#words" data-toc="words"><span>Kind words</span><i aria-hidden="true"></i><b><span class="vh">page </span>5</b></a></li>
-          <li><a href="#hobbies" data-toc="hobbies"><span>Off the clock</span><i aria-hidden="true"></i><b><span class="vh">page </span>6</b></a></li>
-          <li><a href="#contact" data-toc="contact"><span>Say hi</span><i aria-hidden="true"></i><b><span class="vh">page </span>7</b></a></li>
-        </ol>
-      </nav>
-      <div class="nb-foot">
-        <p class="nb-open"><span class="dot" aria-hidden="true"></span>Open to senior UX roles in Bengaluru, Pune, Mumbai &amp; Hyderabad</p>
-        <a class="cta c-coral" href="#contact">Say hi <span class="arr" aria-hidden="true">→</span></a>
-        <p class="nb-clock" aria-hidden="true">It's <b data-clock>--:--</b> in Kolkata</p>
-      </div>
-    </aside>
-
-    <div class="nb-page">
 
   <main id="main">
     <!-- Hero -->
@@ -55,11 +31,10 @@
       <div class="fn-hero-text">
         <p class="fn-hi"><span class="hand">Hi, I'm Sharmistha,</span> <span class="hand hl-mark">a UX designer</span></p>
         <h1 id="hero-title">I watch people, then make software simpler.</h1>
-        <p class="fn-sub">Trained in zoology, now three years into UX: SaaS dashboards, AI assistants and websites.</p>
-        <p class="fn-open"><span class="dot" aria-hidden="true"></span>Open to senior UX roles in Bengaluru, Pune, Mumbai &amp; Hyderabad</p>
+        <p class="fn-sub">Trained in zoology. Three years designing SaaS dashboards, AI assistants and websites.</p>
+        <p class="fn-cta"><a class="cta c-coral" href="#work">See my work <span class="arr" aria-hidden="true">↓</span></a></p>
       </div>
-      <figure class="fn-paper toy" data-toy aria-labelledby="toy-title">
-        <span class="tape" aria-hidden="true"></span>
+      <figure class="toy" data-toy aria-labelledby="toy-title">
         <figcaption class="toy-hint hand" id="toy-title">Too many buttons. Tap the extras away.</figcaption>
         <div class="toy-screen">
           <div class="toy-top" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -178,8 +153,7 @@
       <div class="fn-head"><h2 id="about-title">About</h2></div>
       <div class="fn-about-grid">
         <figure class="fn-polaroid rv">
-          <span class="tape" aria-hidden="true"></span>
-          <img src="assets/img/portrait.webp" alt="Portrait of Sharmistha Debnath" width="380" height="383" loading="lazy">
+            <img src="assets/img/portrait.webp" alt="Portrait of Sharmistha Debnath" width="380" height="383" loading="lazy">
           <figcaption class="hand">Kolkata, India</figcaption>
         </figure>
         <div class="rv">
@@ -332,6 +306,7 @@
 
   <footer class="fn-contact" id="contact" data-pg="7" data-sec="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">Say <span class="pop">hi.</span></h2>
+    <p class="fn-avail"><span class="dot" aria-hidden="true"></span>Open to senior UX roles in Bengaluru, Pune, Mumbai &amp; Hyderabad</p>
     <p class="fn-mail"><a class="mail" href="mailto:sharmistha2002debnath@gmail.com">sharmistha2002debnath@gmail.com</a> <button type="button" class="cta c-coral fn-copy" data-copy="sharmistha2002debnath@gmail.com" aria-label="Copy email address">Copy</button> <span class="copied" aria-live="polite"></span></p>
     <p class="fn-links">
       <a class="cta c-coral" href="https://www.linkedin.com/in/sharmisthadebnath/" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
@@ -344,18 +319,6 @@
     </div>
   </footer>
 
-    </div>
-
-    <div class="nb-tabs" aria-hidden="true">
-      <a href="#main" tabindex="-1" data-tab="hello" style="--c:var(--sun)">1</a>
-      <a href="#work" tabindex="-1" data-tab="work" style="--c:var(--sky)">2</a>
-      <a href="#about" tabindex="-1" data-tab="about" style="--c:var(--pink)">3</a>
-      <a href="#skills" tabindex="-1" data-tab="skills" style="--c:var(--mint)">4</a>
-      <a href="#words" tabindex="-1" data-tab="words" style="--c:var(--peach)">5</a>
-      <a href="#hobbies" tabindex="-1" data-tab="hobbies" style="--c:var(--sky)">6</a>
-      <a href="#contact" tabindex="-1" data-tab="contact" style="--c:var(--sun)">7</a>
-    </div>
-  </div>
 
 
   <div class="fn-cursor" aria-hidden="true" hidden>
