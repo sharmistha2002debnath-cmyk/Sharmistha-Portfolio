@@ -154,26 +154,13 @@
     } else { auto = false; show(0); }
   }
 
-  /* Magnifier cursor with a ladybug that follows. Mouse/trackpad only;
+  /* Magnifier cursor with a trail of squares on the dot grid. Mouse/trackpad only;
      with reduced motion the normal cursor stays. ---------------------- */
   const lensEl = document.querySelector(".fn-cursor");
-  const bugEl = document.querySelector(".fn-bug");
   if (lensEl && fine && !reduce) {
-    lensEl.hidden = false; if (bugEl) bugEl.hidden = false;
+    lensEl.hidden = false;
     root.classList.add("has-pen");
-    let x = -200, y = -200, bx = -200, by = -200, ang = 0, raf = 0;
-    const loop = () => {
-      raf = 0;
-      const dx = x - bx, dy = y - by, d = Math.hypot(dx, dy);
-      if (d > 34) {                       /* stay a little behind the lens */
-        const k = Math.min(0.12, (d - 34) / d);
-        bx += dx * k; by += dy * k;
-        const target = Math.atan2(dy, dx) * 180 / Math.PI + 90;
-        let diff = ((target - ang + 540) % 360) - 180; ang += diff * 0.25;
-      }
-      if (bugEl) bugEl.style.transform = `translate3d(${bx - 10}px, ${by - 12}px, 0) rotate(${ang.toFixed(1)}deg)`;
-      if (d > 35) raf = requestAnimationFrame(loop);
-    };
+    let x = -200, y = -200;
     const trail = document.createElement("div");
     trail.className = "sq-trail"; trail.setAttribute("aria-hidden", "true");
     document.body.appendChild(trail);
@@ -194,15 +181,13 @@
       if (e.pointerType !== "mouse") return;
       x = e.clientX; y = e.clientY;
       drop(x, y);
-      if (bx < -100) { bx = x - 40; by = y + 30; }
-      lensEl.style.opacity = "1"; if (bugEl) bugEl.style.opacity = "1";
+      lensEl.style.opacity = "1";
       lensEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       const tgt = e.target instanceof Element ? e.target : null;
       lensEl.classList.toggle("hover", !!(tgt && tgt.closest("a, button, label, summary, [role='button']")));
       lensEl.classList.toggle("looking", !!(tgt && tgt.closest("[data-look]")));
-      if (!raf) raf = requestAnimationFrame(loop);
     }, { passive: true });
-    document.addEventListener("mouseleave", () => { lensEl.style.opacity = "0"; if (bugEl) bugEl.style.opacity = "0"; });
+    document.addEventListener("mouseleave", () => { lensEl.style.opacity = "0"; });
     addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") lensEl.classList.add("press"); });
     addEventListener("pointerup", () => lensEl.classList.remove("press"));
   }
