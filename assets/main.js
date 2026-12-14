@@ -104,10 +104,10 @@
   }
 
   /* Kolkata clock ------------------------------------------------------ */
-  const clock = document.querySelector("[data-clock]");
-  if (clock) {
+  const clocks = document.querySelectorAll("[data-clock]");
+  if (clocks.length) {
     const fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Kolkata" });
-    const tick = () => (clock.textContent = fmt.format(new Date()));
+    const tick = () => clocks.forEach((c) => (c.textContent = fmt.format(new Date())));
     tick(); setInterval(tick, 15000);
   }
 
@@ -214,10 +214,36 @@
     slides.forEach(function (s, k) { s.hidden = k !== i; s.classList.toggle("is-on", k === i); });
     num.textContent = "0" + (i + 1);
     box.setAttribute("data-tone", String(i + 1));
+    document.dispatchEvent(new CustomEvent("hobby:change"));
     text.innerHTML = '<h3 class="hand">' + data[i][0] + "</h3><p>" + data[i][1] + "</p>";
   }
   box.querySelector("[data-hb-next]").addEventListener("click", function () { show(i + 1); });
   box.querySelector("[data-hb-prev]").addEventListener("click", function () { show(i - 1); });
+})();
+
+/* Notebook: desk colour, active index entry and tab follow the section in view */
+(function () {
+  var secs = document.querySelectorAll("[data-sec]");
+  if (!secs.length || !document.body.classList.contains("nbook")) return;
+  var cur = null;
+  function paint(sec) {
+    cur = sec;
+    var c = getComputedStyle(sec).getPropertyValue("--desk").trim();
+    if (c) document.body.style.setProperty("--desk-now", c);
+    var id = sec.getAttribute("data-sec");
+    document.querySelectorAll("[data-toc]").forEach(function (a) {
+      if (a.getAttribute("data-toc") === id) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+    document.querySelectorAll("[data-tab]").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-tab") === id); });
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) paint(e.target); });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+  paint(secs[0]);
+  document.addEventListener("hobby:change", function () { if (cur && cur.id === "hobbies") paint(cur); });
 })();
 
 /* Year -------------------------------------------------------------- */

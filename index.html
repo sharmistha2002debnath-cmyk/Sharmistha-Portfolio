@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="fn">
+<body class="fn nbook">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="fn-bar">
@@ -24,9 +24,34 @@
     </nav>
   </header>
 
+  <div class="nb">
+    <aside class="nb-left" aria-label="Notebook index">
+      <p class="hand nb-of">field notes of</p>
+      <p class="nb-name">Sharmistha Debnath</p>
+      <p class="nb-role">UX designer, Kolkata</p>
+      <nav aria-label="Contents">
+        <ol class="nb-toc">
+          <li><a href="#main" data-toc="hello"><span>Hello</span><i aria-hidden="true"></i><b><span class="vh">page </span>1</b></a></li>
+          <li><a href="#work" data-toc="work"><span>Work</span><i aria-hidden="true"></i><b><span class="vh">page </span>2</b></a></li>
+          <li><a href="#about" data-toc="about"><span>About</span><i aria-hidden="true"></i><b><span class="vh">page </span>3</b></a></li>
+          <li><a href="#skills" data-toc="skills"><span>What I bring</span><i aria-hidden="true"></i><b><span class="vh">page </span>4</b></a></li>
+          <li><a href="#words" data-toc="words"><span>Kind words</span><i aria-hidden="true"></i><b><span class="vh">page </span>5</b></a></li>
+          <li><a href="#hobbies" data-toc="hobbies"><span>Off the clock</span><i aria-hidden="true"></i><b><span class="vh">page </span>6</b></a></li>
+          <li><a href="#contact" data-toc="contact"><span>Say hi</span><i aria-hidden="true"></i><b><span class="vh">page </span>7</b></a></li>
+        </ol>
+      </nav>
+      <div class="nb-foot">
+        <p class="nb-open"><span class="dot" aria-hidden="true"></span>Open to senior UX roles in Bengaluru, Pune, Mumbai &amp; Hyderabad</p>
+        <a class="cta c-coral" href="#contact">Say hi <span class="arr" aria-hidden="true">→</span></a>
+        <p class="nb-clock" aria-hidden="true">It's <b data-clock>--:--</b> in Kolkata</p>
+      </div>
+    </aside>
+
+    <div class="nb-page">
+
   <main id="main">
     <!-- Hero -->
-    <section class="fn-hero" aria-labelledby="hero-title">
+    <section class="fn-hero" aria-labelledby="hero-title" data-pg="1" data-sec="hello">
       <div class="fn-hero-text">
         <p class="fn-hi"><span class="hand">Hi, I'm Sharmistha,</span> <span class="hand hl-mark">a UX designer</span></p>
         <h1 id="hero-title">Zoology taught me to watch. Now I watch people use software, then make it simpler.</h1>
@@ -71,7 +96,7 @@
     </section>
 
     <!-- Work -->
-    <section class="fn-sec" id="work" aria-labelledby="work-title">
+    <section class="fn-sec" id="work" data-pg="2" data-sec="work" aria-labelledby="work-title">
       <div class="fn-head">
         <h2 id="work-title">Work</h2>
         <p class="hand fn-aside">the NDA-friendly version</p>
@@ -164,7 +189,7 @@
     </section>
 
     <!-- About -->
-    <section class="fn-sec fn-about" id="about" aria-labelledby="about-title">
+    <section class="fn-sec fn-about" id="about" data-pg="3" data-sec="about" aria-labelledby="about-title">
       <div class="fn-head"><h2 id="about-title">About</h2></div>
       <div class="fn-about-grid">
         <figure class="fn-polaroid rv">
@@ -185,7 +210,7 @@
     </section>
 
     <!-- What I bring -->
-    <section class="fn-sec" id="skills" aria-labelledby="skills-title">
+    <section class="fn-sec" id="skills" data-pg="4" data-sec="skills" aria-labelledby="skills-title">
       <div class="fn-head"><h2 id="skills-title">What I bring</h2></div>
       <div class="fn-bring">
         <p class="rv"><span class="tag hand">the craft</span><span>I design <span class="hl">products and interactions</span>, build <span class="circ">design systems</span> in Figma, prototype, and make responsive web that meets WCAG AA.</span></p>
@@ -195,7 +220,7 @@
     </section>
 
     <!-- Kind words -->
-    <section class="fn-sec" id="words" aria-labelledby="words-title">
+    <section class="fn-sec" id="words" data-pg="5" data-sec="words" aria-labelledby="words-title">
       <div class="fn-head">
         <h2 id="words-title">Kind words</h2>
         <p class="hand fn-aside">from LinkedIn</p>
@@ -214,7 +239,7 @@
     </section>
 
     <!-- Off the clock -->
-    <section class="fn-sec fn-hobby" id="hobbies" aria-labelledby="hobby-title" data-hobby>
+    <section class="fn-sec fn-hobby" id="hobbies" data-pg="6" data-sec="hobbies" aria-labelledby="hobby-title" data-hobby>
       <div class="fn-head"><h2 id="hobby-title">Off the clock</h2><p class="hand fn-aside">three things I love</p></div>
       <div class="hb-grid">
         <div class="hb-stage">
@@ -320,7 +345,7 @@
     </section>
   </main>
 
-  <footer class="fn-contact" id="contact" aria-labelledby="contact-title">
+  <footer class="fn-contact" id="contact" data-pg="7" data-sec="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">Say <span class="pop">hi.</span></h2>
     <p class="fn-mail"><a class="mail" href="mailto:sharmistha2002debnath@gmail.com">sharmistha2002debnath@gmail.com</a> <button type="button" class="cta c-coral fn-copy" data-copy="sharmistha2002debnath@gmail.com" aria-label="Copy email address">Copy</button> <span class="copied" aria-live="polite"></span></p>
     <p class="fn-links">
@@ -333,6 +358,20 @@
       <span aria-hidden="true">It's <b data-clock>--:--</b> in Kolkata</span>
     </div>
   </footer>
+
+    </div>
+
+    <div class="nb-tabs" aria-hidden="true">
+      <a href="#main" tabindex="-1" data-tab="hello" style="--c:var(--sun)">1</a>
+      <a href="#work" tabindex="-1" data-tab="work" style="--c:var(--sky)">2</a>
+      <a href="#about" tabindex="-1" data-tab="about" style="--c:var(--pink)">3</a>
+      <a href="#skills" tabindex="-1" data-tab="skills" style="--c:var(--mint)">4</a>
+      <a href="#words" tabindex="-1" data-tab="words" style="--c:var(--peach)">5</a>
+      <a href="#hobbies" tabindex="-1" data-tab="hobbies" style="--c:var(--sky)">6</a>
+      <a href="#contact" tabindex="-1" data-tab="contact" style="--c:var(--sun)">7</a>
+    </div>
+  </div>
+
 
   <div class="fn-cursor" aria-hidden="true" hidden>
     <svg class="pen" viewBox="0 0 40 40"><path d="M4 4 L9.5 18.5 L28 37 Q31 39 33.5 36.5 L36.5 33.5 Q39 31 37 28 L18.5 9.5 Z" fill="#ffd45c" stroke="#1d2116" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4 L9.5 18.5 L18.5 9.5 Z" fill="#f6d7b0" stroke="#1d2116" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4 L6.6 10.8 L10.8 6.6 Z" fill="#1d2116"/><path d="M25 34 L34 25" stroke="#1d2116" stroke-width="1.6"/></svg>

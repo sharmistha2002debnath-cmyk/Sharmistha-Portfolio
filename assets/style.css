@@ -1323,3 +1323,88 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .fn-hero, .fn-sec, .fn-contact, .fn-sec::before { transition: none; }
 }
+
+/* ===== v30: open field notebook ===== */
+/* desk colour for each page (also the tab colour) */
+[data-sec="hello"]   { --desk: var(--sun); }
+[data-sec="work"]    { --desk: var(--sky); }
+[data-sec="about"]   { --desk: var(--pink); }
+[data-sec="skills"]  { --desk: var(--mint); }
+[data-sec="words"]   { --desk: var(--peach); }
+[data-sec="hobbies"] { --desk: var(--peach); }
+#hobbies[data-tone="2"] { --desk: var(--sky); }
+#hobbies[data-tone="3"] { --desk: var(--pink); }
+[data-sec="contact"] { --desk: var(--sun); }
+
+body.nbook { background: var(--desk-now, var(--sun)); transition: background-color 600ms var(--ease); }
+body.nbook::before { opacity: .35; }
+
+/* sections become pages: no full-width bands, no waves */
+.nb .fn-hero, .nb .fn-sec, .nb .fn-contact { border-image: none; box-shadow: none; clip-path: none; background: transparent; max-width: none; margin: 0; }
+.nb .fn-sec::before, .nb .fn-contact::before { display: none; }
+.nb .fn-hero, .nb .fn-sec { padding: 64px 22px 56px; }
+.nb .fn-sec { border-top: 1.5px dashed rgba(29,33,22,.3); }
+.nb [data-pg] { position: relative; }
+.nb [data-pg]::after { content: "p. " attr(data-pg); position: absolute; top: 18px; right: 22px; font-family: var(--hand); font-size: 22px; color: var(--muted); }
+.nb .fn-contact[data-pg]::after { color: #f6f1e6; }
+.nb .fn-hero, .nb #about, .nb #words, .nb #hobbies { --muted: #56584c; }
+.nb .fn-head { margin-bottom: 28px; }
+.nb .fn-head h2 { font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -0.035em; }
+.nb .fn-head h2::after { content: ""; display: block; height: 8px; margin-top: 4px; width: 2.2em; background: var(--desk); border-radius: 4px; transform: rotate(-1.5deg); }
+.nb .fn-tiles { border-top: 0; padding-top: 0; }
+.nb .fn-hero { grid-template-columns: 1fr; gap: 36px; }
+.nb .fn-hero h1 { font-size: clamp(32px, 3.6vw, 52px); max-width: 15em; }
+.nb .fn-contact { margin: 0; padding: 64px 22px 28px; background: var(--ink); border-radius: 0 0 14px 14px; }
+.nb .fn-contact > * { max-width: none; }
+.nb .hb-stage { border-color: var(--ink); }
+.nb #words figure { background: #fffaf0; }
+
+/* the page itself (mobile first: one paper page on the desk) */
+.nb { padding: 12px 10px 28px; }
+.nb-page { background: #f8f3e8; border: 1.5px solid var(--ink); border-radius: 14px; min-width: 0; }
+.nb-left, .nb-tabs { display: none; }
+
+@media (min-width: 640px) { .nb .fn-hero, .nb .fn-sec { padding: 72px 40px 64px; } .nb .fn-contact { padding: 72px 40px 32px; } .nb [data-pg]::after { right: 36px; } }
+
+/* desktop: an open notebook */
+@media (min-width: 1100px) {
+  .nbook .fn-bar { display: none; }
+  .nb { display: grid; grid-template-columns: minmax(300px, 340px) minmax(0, 1fr) 60px; max-width: 1440px; margin: 0 auto; padding: 28px 24px 40px 32px; align-items: start; }
+  .nb-left { display: flex; flex-direction: column; gap: 22px; position: sticky; top: 28px; height: calc(100vh - 56px); overflow: auto;
+    padding: 40px 34px 32px; background: #fbf7ee; border: 1.5px solid var(--ink); border-right: 0; border-radius: 14px 0 0 14px;
+    background-image: repeating-linear-gradient(transparent 0 33px, rgba(29,33,22,.07) 33px 34px); }
+  .nb-page { position: relative; border-radius: 0 14px 14px 0; box-shadow: inset 22px 0 26px -22px rgba(29,33,22,.28); }
+  .nb-page::before { content: ""; position: absolute; left: 10px; top: 14px; bottom: 14px; border-left: 2px dashed rgba(29,33,22,.25); pointer-events: none; }
+  .nb .fn-hero, .nb .fn-sec { padding: 72px 56px 64px 64px; }
+  .nb .fn-contact { padding: 72px 56px 32px 64px; border-radius: 0 0 14px 0; }
+  .nb [data-pg]::after { right: 48px; top: 22px; }
+  .nb .fn-hero .fn-hi, .nb .fn-hero .fn-open { display: none; }
+  .nb .fn-tiles .mk-app { zoom: .82; }
+
+  .nb-of { margin: 0; font-size: 24px; color: var(--muted); transform: rotate(-3deg); transform-origin: left; }
+  .nb-name { margin: -8px 0 0; font-size: 34px; font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+  .nb-role { margin: -12px 0 0; color: var(--muted); }
+  .nb-toc { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 2px; }
+  .nb-toc a { display: flex; align-items: baseline; gap: 8px; padding: 7px 8px; margin: 0 -8px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 17px; }
+  .nb-toc a i { flex: 1; border-bottom: 2px dotted rgba(29,33,22,.35); transform: translateY(-4px); }
+  .nb-toc a b { font-family: var(--hand); font-size: 22px; font-weight: 600; min-width: 1ch; text-align: right; }
+  .nb-toc a:hover { background: rgba(29,33,22,.06); }
+  .nb-toc a[aria-current] { background: var(--desk-now, var(--sun)); font-weight: 600; }
+  .nb-toc a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .nb-foot { margin-top: auto; display: grid; gap: 14px; justify-items: start; }
+  .nb-open { margin: 0; display: flex; gap: 10px; align-items: baseline; font-size: 14px; color: var(--muted); line-height: 1.45; }
+  .nb-open .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ink); flex: none; transform: translateY(-1px); }
+  .nb-clock { margin: 0; font-size: 14px; color: var(--muted); }
+
+  .nb-tabs { display: flex; flex-direction: column; gap: 8px; position: sticky; top: 64px; padding-top: 8px; }
+  .nb-tabs a { display: grid; place-items: center; width: 40px; height: 54px; margin-left: -1.5px; background: var(--c); border: 1.5px solid var(--ink); border-left: 0;
+    border-radius: 0 10px 10px 0; color: var(--ink); text-decoration: none; font-family: var(--hand); font-size: 24px; font-weight: 600;
+    transition: width 220ms var(--ease); }
+  .nb-tabs a:hover, .nb-tabs a.on { width: 54px; }
+}
+@media (min-width: 1360px) { .nb .fn-hero { grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; } }
+@media (prefers-reduced-motion: reduce) { body.nbook, .nb-tabs a { transition: none; } }
+@media (min-width: 1100px) {
+  .nb-left { background-image: none; }
+  .nb .fn-foot > span[aria-hidden="true"] { display: none; }
+}
