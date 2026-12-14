@@ -957,7 +957,7 @@ a.stk:active, button.stk:active { transform: translateY(0); box-shadow: var(--st
   --bg: #f6f1e6; --surface: #efe9dc; --surface-2: #e8e1d2;
   --ink: #1d2116; --muted: #56584c; --faint: #686a5d; --grey-head: #56584c;
   --line: #ddd5c4; --line-strong: #c9c0ac;
-  --hand: "Caveat", cursive;
+  --hand: "Kalam", cursive;
   --mark: #f2d36e;
   --c-sage: #c9d3b6; --c-ochre: #e9c98a; --c-clay: #e6b9a3; --c-blue: #b9cad6;
 }
@@ -1531,3 +1531,18 @@ body.fn::before { display: none; }
 .fn-avail .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sun); flex: none; transform: translateY(-1px); }
 .fn-contact .fn-avail { margin: 10px auto 26px; }
 .fn-contact h2 { font-size: clamp(48px, 9vw, 128px); }
+
+/* ── v34: Kalam handwriting (wider than Caveat, so sizes drop ~20%) ── */
+.fn .hand, .fn-hi .hand { font-weight: 400; }
+.fn-hi { font-size: clamp(24px, 2.7vw, 34px); line-height: 1.35; }
+.toy-hint { font-size: 21px !important; }
+.fn-meta .hand { font-size: 21px; }
+.fn-trail .yr { font-size: 21px; }
+.fn-trail .here { font-size: 17px; font-weight: 400; }
+.fn-bring .tag { font-size: 21px; }
+.fn .sk text { font-size: 19px; font-weight: 400; }
+.toy-done { font-size: 19px; }
+.fn-aside { font-size: 22px; }
+.fn-tiles .fn-note { font-size: 19px; }
+.fn-polaroid figcaption { font-size: 21px; }
+.hb-copy h3.hand { font-size: clamp(38px, 4.6vw, 56px); font-weight: 700; }
