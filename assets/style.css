@@ -1858,3 +1858,30 @@ body.fn, .fn-bar {
 /* v45: Jersey 20 reads ~20% smaller than Spline Sans at the same size */
 main h2:not(.hand) { font-size: clamp(32px, 2.8vw, 40px) !important; line-height: 1.05; }
 .fn-tiles h3 { font-size: 30px !important; line-height: 1.05; }
+
+/* ── v46: Cossette Texte headings; scale H1 56 / H2 36 / H3 22; body 14 ── */
+:root { --head: "Cossette Texte", var(--sans); }
+:where(h1, h2, h3, h4):not(.hand), .fn-name, .film-cap b, .toy-h { font-weight: 700 !important; letter-spacing: -0.015em !important; }
+.fn-name { font-size: 18px; }
+h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 56px !important; line-height: 1.05 !important; }
+main h2:not(.hand), .cs h2, article h2 { font-size: 36px !important; line-height: 1.1 !important; }
+main h3:not(.hand), .fn-tiles h3, .fn-entry h3 { font-size: 22px !important; line-height: 1.2 !important; }
+main h4 { font-size: 16px !important; }
+/* body copy */
+body.fn { font-size: 14px; }
+body.fn main p:not(.hand), body.fn main li, body.fn main dd, body.fn main dt, body.fn blockquote, body.fn figcaption:not(.hand),
+.fn-lead, .fn-bring p, .fn-bring span:not(.tag), .fn-quotes blockquote, .fn-tiles p, .fn-trail p, .fn-avail { font-size: 14px !important; line-height: 1.6 !important; }
+/* hero description is the one lead paragraph: a step above body so it doesn't vanish under a 56px heading */
+.fn-hero .fn-sub { font-size: 16px !important; max-width: 46em !important; }
+@media (max-width: 600px) {
+  h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 36px !important; }
+  main h2:not(.hand), .cs h2, article h2 { font-size: 28px !important; }
+  .fn-name { font-size: 17px !important; }
+}
+/* v46b: every heading in Cossette, case pages included; leftovers onto the scale */
+:where(h1, h2, h3, h4):not(.hand) { font-family: var(--head) !important; }
+.fn-trail b { font-size: 16px !important; }
+.fn-links, .fn-links a, .fn-contact a:not(.mail):not(.cta) { font-size: 15px !important; }
+.next-cs a { font-family: var(--head) !important; font-weight: 700; font-size: 36px !important; letter-spacing: -0.015em; }
+.next-cs a .arr { font-size: 28px !important; }
+@media (max-width: 600px) { .next-cs a { font-size: 28px !important; } }
