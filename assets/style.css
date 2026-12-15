@@ -1885,3 +1885,6 @@ body.fn main p:not(.hand), body.fn main li, body.fn main dd, body.fn main dt, bo
 .next-cs a { font-family: var(--head) !important; font-weight: 700; font-size: 36px !important; letter-spacing: -0.015em; }
 .next-cs a .arr { font-size: 28px !important; }
 @media (max-width: 600px) { .next-cs a { font-size: 28px !important; } }
+
+/* v47: selected media tiles were hidden by the old hero ".sel" selection-box rule (opacity 0, absolute) */
+.mk-tile.sel { position: relative !important; inset: auto !important; opacity: 1 !important; pointer-events: auto; border: 0; display: block !important; }
