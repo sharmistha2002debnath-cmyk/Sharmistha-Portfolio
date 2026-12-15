@@ -1804,7 +1804,7 @@ body.fn, .fn-bar {
 .sq-trail { display: none !important; }
 
 /* ── v44: Spline Sans headings (tighter tracking); hero = lightest sky blue fading to white ── */
-:root { --head: "Spline Sans", var(--sans); --sky: #eef8fd; }
+:root { --head: "Spline Sans", var(--sans); --sky: #f5fbfe; }
 :where(h1, h2, h3):not(.hand), .fn-name, .film-cap b, .toy-h { letter-spacing: -0.025em !important; }
 .fn-hero h1 { font-weight: 700; }
 .fn-hero { position: relative; isolation: isolate; }
