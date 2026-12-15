@@ -266,3 +266,11 @@
 /* Year -------------------------------------------------------------- */
   document.querySelectorAll("[data-year]").forEach((n) => (n.textContent = new Date().getFullYear()));
 })();
+
+/* v44c: navbar colour follows the section under it */
+(function () {
+  var bar = document.querySelector('.fn-bar'), hero = document.querySelector('.fn-hero');
+  if (!bar || !hero) return;
+  function sync() { bar.classList.toggle('past-hero', hero.getBoundingClientRect().bottom <= bar.offsetHeight); }
+  addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
+})();

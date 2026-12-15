@@ -1802,3 +1802,32 @@ body.fn, .fn-bar {
 /* v43: small realistic pencil cursor, no square trail */
 .fn-cursor .lens { width: 22px !important; height: 22px !important; left: -1px !important; top: -21px !important; filter: drop-shadow(0 1px 1px rgba(29,33,22,.22)) !important; }
 .sq-trail { display: none !important; }
+
+/* ── v44: Spline Sans headings (tighter tracking); hero = lightest sky blue fading to white ── */
+:root { --head: "Spline Sans", var(--sans); --sky: #eef8fd; }
+:where(h1, h2, h3):not(.hand), .fn-name, .film-cap b, .toy-h { letter-spacing: -0.025em !important; }
+.fn-hero h1 { font-weight: 700; }
+.fn-hero { position: relative; isolation: isolate; }
+.fn-bar {
+  background-color: var(--sky) !important;
+  background-image: linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px) !important;
+  background-size: 12px 12px !important; background-attachment: fixed !important;
+}
+.fn-hero::after {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); pointer-events: none;
+  background-image:
+    linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px),
+    linear-gradient(180deg, var(--sky) 0%, var(--sky) 35%, #ffffff 100%);
+  background-size: 12px 12px, 12px 12px, 100% 100%;
+  background-attachment: fixed, fixed, scroll;
+}
+
+/* v44b: keep hero text off the screen edges on phones */
+@media (max-width: 600px) {
+  .fn-hero-text { padding-left: 20px; padding-right: 20px; box-sizing: border-box; }
+  .fn-hero h1 { font-size: 26px !important; }
+}
+/* v44c: navbar is sky blue over the hero, page colour once scrolled past it */
+.fn-bar { transition: background-color 200ms var(--ease); }
+.fn-bar.past-hero { background-color: #fcfbf7 !important; }
+@media (prefers-reduced-motion: reduce) { .fn-bar { transition: none; } }
