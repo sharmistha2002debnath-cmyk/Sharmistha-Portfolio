@@ -1804,12 +1804,12 @@ body.fn, .fn-bar {
 .sq-trail { display: none !important; }
 
 /* ── v44: Spline Sans headings (tighter tracking); hero = lightest sky blue fading to white ── */
-:root { --head: "Spline Sans", var(--sans); --sky: #f5fbfe; }
+:root { --head: "Spline Sans", var(--sans); --hero-sky: #f5fbfe; }
 :where(h1, h2, h3):not(.hand), .fn-name, .film-cap b, .toy-h { letter-spacing: -0.025em !important; }
 .fn-hero h1 { font-weight: 700; }
 .fn-hero { position: relative; isolation: isolate; }
 .fn-bar {
-  background-color: var(--sky) !important;
+  background-color: var(--hero-sky) !important;
   background-image: linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px) !important;
   background-size: 12px 12px !important; background-attachment: fixed !important;
 }
@@ -1817,7 +1817,7 @@ body.fn, .fn-bar {
   content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); pointer-events: none;
   background-image:
     linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px),
-    linear-gradient(180deg, var(--sky) 0%, var(--sky) 35%, #ffffff 100%);
+    linear-gradient(180deg, var(--hero-sky) 0%, var(--hero-sky) 35%, #ffffff 100%);
   background-size: 12px 12px, 12px 12px, 100% 100%;
   background-attachment: fixed, fixed, scroll;
 }
@@ -1888,3 +1888,45 @@ body.fn main p:not(.hand), body.fn main li, body.fn main dd, body.fn main dt, bo
 
 /* v47: selected media tiles were hidden by the old hero ".sel" selection-box rule (opacity 0, absolute) */
 .mk-tile.sel { position: relative !important; inset: auto !important; opacity: 1 !important; pointer-events: auto; border: 0; display: block !important; }
+
+/* ── v48: Dosis headings (H1 56/64, -0.84px) and a bit more colour; buttons stay #1D2116 ── */
+:root { --head: "Dosis", var(--sans);
+  --band-sage: #eef5e8; --band-peach: #fdf0ea; --band-butter: #fdf6e1;
+  --pop-butter: #f6dc8c; --accent: #9a4a37; }
+:where(h1, h2, h3, h4):not(.hand), .fn-name, .film-cap b, .toy-h, .next-cs a { font-family: var(--head) !important; font-weight: 700 !important; letter-spacing: -0.015em !important; }
+h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 56px !important; line-height: 64px !important; }
+main h2:not(.hand), .cs h2, article h2 { font-size: 36px !important; line-height: 44px !important; }
+main h3:not(.hand), .fn-tiles h3, .fn-entry h3 { font-size: 22px !important; line-height: 28px !important; }
+.fn-name { font-size: 20px !important; }
+.next-cs a { font-size: 36px !important; line-height: 44px; }
+@media (max-width: 600px) {
+  h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 38px !important; line-height: 44px !important; }
+  main h2:not(.hand), .cs h2, article h2 { font-size: 28px !important; line-height: 34px !important; }
+  .next-cs a { font-size: 28px !important; line-height: 34px; }
+  .fn-name { font-size: 18px !important; }
+}
+/* full-bleed soft colour bands, graph paper kept on top */
+#about, #words, #hobbies { position: relative; isolation: isolate; padding-top: 96px; padding-bottom: 96px; }
+#about::after, #words::after, #hobbies::after {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); pointer-events: none;
+  background-image: linear-gradient(rgba(29,33,22,.032) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.032) 1px, transparent 1px);
+  background-size: 12px 12px; background-attachment: fixed; }
+#about::after { background-color: var(--band-sage); }
+#words::after { background-color: var(--band-peach); }
+#hobbies::after { background-color: var(--band-butter); }
+/* brighter work-tile backdrops */
+.fn-tiles .fn-entry:nth-child(1) .fn-vis { background: #cfe5f1 !important; }
+.fn-tiles .fn-entry:nth-child(2) .fn-vis { background: #f5d4c8 !important; }
+.fn-tiles .fn-entry:nth-child(3) .fn-vis { background: #d5e8c6 !important; }
+.fn-tiles .fn-entry:nth-child(4) .fn-vis { background: #f5e3b3 !important; }
+/* hobby frames in colour once opened */
+.film-frame.t-sand, .film-shot.t-sand .film-pic { background: #f5e3b3 !important; }
+.film-frame.t-rose, .film-shot.t-rose .film-pic { background: #f5d4c8 !important; }
+.film-frame.t-sage, .film-shot.t-sage .film-pic { background: #d5e8c6 !important; }
+/* accents */
+.fn-aside { color: var(--accent) !important; }
+#about .fn-trail .here, .fn-trail .here { background: var(--pop-butter) !important; }
+.fn-bring .hl { background: linear-gradient(transparent 55%, var(--pop-butter) 55%, var(--pop-butter) 92%, transparent 92%) !important; }
+.fn-contact h2 .pop { color: var(--pop-butter) !important; }
+.fn-avail .dot { background: var(--pop-butter) !important; }
+.fn-mail .mail { background: linear-gradient(var(--pop-butter), var(--pop-butter)) 0 100% / 100% 3px no-repeat !important; }
