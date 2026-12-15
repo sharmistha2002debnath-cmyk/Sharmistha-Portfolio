@@ -1831,3 +1831,30 @@ body.fn, .fn-bar {
 .fn-bar { transition: background-color 200ms var(--ease); }
 .fn-bar.past-hero { background-color: #fcfbf7 !important; }
 @media (prefers-reduced-motion: reduce) { .fn-bar { transition: none; } }
+
+/* ── v45: Jersey 20 headings, Caveat handwriting, two-line hero ── */
+:root { --head: "Jersey 20", var(--sans); --hand: "Caveat", cursive; }
+/* Jersey 20 ships one weight: no faux bold, no tight tracking (it is already narrow) */
+:where(h1, h2, h3):not(.hand), .fn-name, .film-cap b, .toy-h { font-weight: 400 !important; letter-spacing: 0.005em !important; font-synthesis: none; }
+.fn-name { font-family: var(--head); font-size: 24px; }
+.fn-hero-text { max-width: 1000px !important; }
+.fn-hero h1 { font-size: clamp(40px, 4.4vw, 64px) !important; line-height: 1 !important; max-width: none !important; text-wrap: wrap; }
+.fn-hero .fn-sub { max-width: 40em; font-size: 17px; line-height: 1.6; text-wrap: balance; }
+/* Caveat is larger and rounder than Zeyada, so sizes come down */
+.fn .hand, .hand { font-weight: 500 !important; letter-spacing: 0 !important; }
+.fn-hi.hand { font-size: clamp(26px, 2.5vw, 32px); }
+.fn-aside { font-size: 23px; }
+.fn-meta .hand { font-size: 22px; }
+.fn-tiles .fn-note { font-size: 21px; }
+.fn-polaroid figcaption { font-size: 23px; }
+.fn-trail .yr { font-size: 23px; }
+.fn-trail .here { font-size: 19px; }
+.fn-bring .tag { font-size: 22px; }
+@media (max-width: 600px) {
+  .fn-hero h1 { font-size: 34px !important; }
+  .fn-hero h1 br { display: none; }
+  .fn-name { font-size: 19px !important; white-space: nowrap; line-height: 1 !important; }
+}
+/* v45: Jersey 20 reads ~20% smaller than Spline Sans at the same size */
+main h2:not(.hand) { font-size: clamp(32px, 2.8vw, 40px) !important; line-height: 1.05; }
+.fn-tiles h3 { font-size: 30px !important; line-height: 1.05; }
