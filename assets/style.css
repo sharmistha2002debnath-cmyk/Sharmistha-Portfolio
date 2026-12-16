@@ -1911,3 +1911,8 @@ body.fn { --bg: #ffffff; background-color: #ffffff !important; }
 .fn-bar, .fn-bar.past-hero { background-color: #ffffff !important; }
 .fn-sec { --sec: #ffffff; background-color: transparent; }
 
+/* v53-font-start: QE John Caplin handwriting (personal-use licence; preview only until licensed) */
+@font-face { font-family: "QE John Caplin"; src: url("fonts/qe-john-caplin.woff2") format("woff2"); font-display: swap; size-adjust: 125%; ascent-override: 78%; descent-override: 22%; line-gap-override: 0%; }
+:root { --hand: "QE John Caplin", "Caveat", cursive; }
+.fn-trail .here { line-height: 1.25 !important; vertical-align: 2px; padding-top: 2px; padding-bottom: 2px; }
+/* v53-font-end */
