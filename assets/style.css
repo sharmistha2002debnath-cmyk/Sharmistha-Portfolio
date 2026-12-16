@@ -1919,3 +1919,13 @@ body.fn { --bg: #ffffff; background-color: #ffffff !important; }
 
 /* v54: hero background plain white (no sky blue) */
 :root { --hero-sky: #ffffff; }
+
+/* v55: livelier hero scene — birds, balloon, chimney smoke */
+.sc-smoke2 { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .sc-birds { animation: scDrift 26s steps(13) infinite alternate; }
+  .sc-balloon { animation: scBob 5s steps(2) infinite alternate; }
+  .sc-smoke1 { animation: scTap 2.2s steps(1) infinite; }
+  .sc-smoke2 { animation: scTap 2.2s steps(1) infinite reverse; }
+}
+@keyframes scBob { to { transform: translateY(2px); } }
