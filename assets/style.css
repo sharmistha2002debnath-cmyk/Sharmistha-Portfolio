@@ -1940,3 +1940,14 @@ main h2:not(.hand), .cs h2, article h2 { font-size: 32px !important; line-height
   main h2:not(.hand), .cs h2, article h2 { font-size: 26px !important; line-height: 32px !important; }
   .next-cs a { font-size: 26px !important; line-height: 32px; }
 }
+
+/* v58: hero rhythm on an 8px grid — eyebrow stays close to H1 (it labels it), description a step further, CTA furthest (new action) */
+.fn-hero .fn-hi { margin: 0 0 16px !important; }
+.fn-hero h1 { margin: 0 !important; }
+.fn-hero .fn-sub { margin-top: 24px !important; }
+.fn-hero .fn-cta { margin-top: 40px !important; }
+@media (max-width: 600px) {
+  .fn-hero .fn-hi { margin-bottom: 12px !important; font-size: 22px !important; white-space: nowrap; }
+  .fn-hero .fn-sub { margin-top: 20px !important; }
+  .fn-hero .fn-cta { margin-top: 32px !important; }
+}
