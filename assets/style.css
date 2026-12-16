@@ -1905,3 +1905,9 @@ main h3:not(.hand), .fn-tiles h3, .fn-entry h3 { font-size: 22px !important; lin
   .next-cs a { font-size: 28px !important; line-height: 34px; }
   .fn-name { font-size: 18px !important; }
 }
+
+/* ── v53: white background across the whole site ── */
+body.fn { --bg: #ffffff; background-color: #ffffff !important; }
+.fn-bar, .fn-bar.past-hero { background-color: #ffffff !important; }
+.fn-sec { --sec: #ffffff; background-color: transparent; }
+
