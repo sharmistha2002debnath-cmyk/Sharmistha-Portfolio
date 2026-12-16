@@ -1929,3 +1929,14 @@ body.fn { --bg: #ffffff; background-color: #ffffff !important; }
   .sc-smoke2 { animation: scTap 2.2s steps(1) infinite reverse; }
 }
 @keyframes scBob { to { transform: translateY(2px); } }
+
+/* v57: H1 Dosis Bold 48/56, 0 tracking; H2 scaled to match; all headings 0 tracking */
+:where(h1, h2, h3, h4):not(.hand), .fn-name, .film-cap b, .toy-h, .next-cs a { letter-spacing: 0 !important; }
+h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 48px !important; line-height: 56px !important; }
+main h2:not(.hand), .cs h2, article h2 { font-size: 32px !important; line-height: 40px !important; }
+.next-cs a { font-size: 32px !important; line-height: 40px; }
+@media (max-width: 600px) {
+  h1:not(.hand), .fn-hero h1, .fn-contact h2 { font-size: 34px !important; line-height: 42px !important; }
+  main h2:not(.hand), .cs h2, article h2 { font-size: 26px !important; line-height: 32px !important; }
+  .next-cs a { font-size: 26px !important; line-height: 32px; }
+}
