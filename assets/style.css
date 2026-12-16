@@ -1916,3 +1916,6 @@ body.fn { --bg: #ffffff; background-color: #ffffff !important; }
 :root { --hand: "QE John Caplin", "Caveat", cursive; }
 .fn-trail .here { line-height: 1.25 !important; vertical-align: 2px; padding-top: 2px; padding-bottom: 2px; }
 /* v53-font-end */
+
+/* v54: hero background plain white (no sky blue) */
+:root { --hero-sky: #ffffff; }
