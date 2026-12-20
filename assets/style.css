@@ -1951,8 +1951,3 @@ main h2:not(.hand), .cs h2, article h2 { font-size: 32px !important; line-height
   .fn-hero .fn-sub { margin-top: 20px !important; }
   .fn-hero .fn-cta { margin-top: 32px !important; }
 }
-
-/* v59: taller hero scene (more sky, taller mountains); same pixel size */
-.hero-scene { height: 184px !important; }
-.fn-hero { padding-bottom: 218px !important; }
-@media (max-width: 520px) { .hero-scene { height: 130px !important; } .fn-hero { padding-bottom: 158px !important; } }
