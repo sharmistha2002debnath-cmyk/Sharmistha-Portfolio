@@ -29,7 +29,7 @@
       <a class="cta c-coral sm back" href="../index.html#work">← All work</a>
       <p class="mono rv">Case study 01</p>
       <h1 class="cs-title rv">An AI assistant for <span class="serif">public project</span> disclosure</h1>
-      <p class="cs-intro rv">A chat widget that sits on a project's website. People can ask what the project is doing, or report a concern about it, with the option to stay anonymous.</p>
+      <p class="cs-intro rv">Big infrastructure projects must explain their impact and give local people a way to complain. That usually means long PDFs and a hard-to-find form. I designed a small chat assistant that sits on the project's site instead: ask a question, or report a concern, anonymously if you choose.</p>
 
       <dl class="meta-grid rv">
         <div><dt class="mono">Role</dt><dd>UX/UI Designer</dd></div>
@@ -69,49 +69,29 @@
           </div>
         </div>
       </figure>
-      <p class="mono caption">Widget: welcome, the two-way choice, and the question thread. Redrawn without branding.</p>
+      <p class="mono caption">Welcome, the two-way choice, and a question thread. Simplified drawings, without branding.</p>
     </div>
 
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">01</span><h2>Context</h2></div>
-        <div class="prose">
-          <p class="big rv">Large infrastructure projects have to publish how they affect the environment and the people around them, and they have to give those people a way to complain.</p>
-          <p class="rv">That information usually sits in long PDF reports, and a complaint usually means finding a form or an email address. The client wanted one small assistant they could place on a project's site. It answers questions about the project and its reports, and it takes complaints in a structured way.</p>
-          <p class="rv">There were two kinds of users. Community members use the widget, often once and often worried. Organisation staff set it up, brand it and manage their account.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">02</span><h2>What I designed</h2></div>
-        <div class="prose">
-          <ul>
-            <li class="rv"><span class="mono">A</span><span><b>The chat widget.</b> Minimised and expanded states, welcome, question thread, complaint form and confirmation.</span></li>
-            <li class="rv"><span class="mono">B</span><span><b>The admin panel.</b> Brand colours, font, logo and chat icon, launcher and greeting text, and complaint categories.</span></li>
-            <li class="rv"><span class="mono">C</span><span><b>The account hub.</b> Profile and security, products, a marketplace filtered by use case and sector, training with badges, support tickets and an activity log.</span></li>
-            <li class="rv"><span class="mono">D</span><span><b>A shared component set</b> for all three, so the widget and the dashboard behave the same way.</span></li>
-          </ul>
-        </div>
-      </div>
+    <section class="wrap glance rv" aria-label="At a glance">
+      <div class="g"><span class="mono">The problem</span><p>Project information is buried in long reports, and complaining means hunting for a form.</p></div>
+      <div class="g"><span class="mono">Who it's for</span><p>Community members, often visiting once and worried. Staff who brand and run the widget.</p></div>
+      <div class="g"><span class="mono">My part</span><p>The chat widget, the admin panel, the account hub, and one component set for all three.</p></div>
     </section>
 
     <section class="cs-section">
       <div class="wrap">
         <div class="section-head rv">
-          <h2 class="section-title" style="font-size:clamp(32px,4.4vw,60px)">Design decisions</h2>
-          <span class="mono">06</span>
+          <h2 class="section-title">Six design moves</h2>
+          <span class="mono">From the first question to the account hub</span>
         </div>
-
         <div class="decisions">
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">01 · Two doors, not a menu</span>
-              <h3>The widget opens with a single choice: ask, or report.</h3>
-              <p>A worried person shouldn't have to work out what a chatbot can do. Showing the two jobs side by side tells them both what it's for and where to go, before they type anything.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">01</span>
+              <h3>Two doors, not a menu.</h3>
+              <p>The widget opens with one choice: ask, or report. A worried person sees what it is for and where to go before typing anything.</p>
             </div>
-            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div class="mk mk-panel">
                 <div class="mk-head"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
                 <p class="mk-h">How can I help today?</p>
@@ -120,14 +100,13 @@
               </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">02 · Anonymity comes first</span>
-              <h3>The first question on the complaint form is who you want to be.</h3>
-              <p>Someone reporting a problem with a project in their town may be afraid of being identified. So the form opens with that choice: give a name and contact details, or report anonymously. The fields below change to match, so nobody fills in a name before they've decided.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">02</span>
+              <h3>Anonymity comes first.</h3>
+              <p>The complaint form starts with who you want to be: named, or anonymous. The fields below adapt, so nobody types a name before deciding.</p>
             </div>
-            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div class="mk mk-panel">
                 <p class="mk-h">Submit a concern</p>
                 <p class="mk-label">Your identity</p>
@@ -139,14 +118,13 @@
               </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">03 · A reference you can keep</span>
-              <h3>Every complaint ends with a reference number, even an anonymous one.</h3>
-              <p>A complaint that goes into a void feels unheard. The confirmation gives a reference number and says what happens next. An optional one-time email address lets anonymous reporters get a reply without sharing their identity. The form also asks whether the issue was raised before, which helps the team link it to earlier reports.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">03</span>
+              <h3>Every report gets a reference.</h3>
+              <p>Even anonymous ones. The confirmation says what happens next, and an optional one-time email lets anonymous reporters still get a reply.</p>
             </div>
-            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div class="mk mk-panel">
                 <div class="mk-center">
                   <span class="mk-check"></span>
@@ -158,14 +136,13 @@
               </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">04 · The widget belongs to the client</span>
-              <h3>Organisations can make the widget look like their own site, within limits.</h3>
-              <p>The widget lives on someone else's website, so it has to look like it belongs there. Admins set five colours, each labelled with where it appears, and upload a logo and chat icon. Fonts come from a short approved list so the widget renders the same on every device. Admins also edit the launcher label, the greeting and the complaint categories.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">04</span>
+              <h3>It looks like the client’s own site.</h3>
+              <p>Admins set five labelled colours, a logo and chat icon, the greeting and complaint categories. Fonts come from a short approved list, so the widget renders the same everywhere.</p>
             </div>
-            <figure class="stage rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:96px 1fr">
                 <div class="mk-side"><span class="logo"></span><i>Dashboard</i><i class="on">Widget</i><i>Concerns</i></div>
                 <div class="mk-main">
@@ -179,14 +156,13 @@
               </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">05 · Stay out of the way</span>
-              <h3>Minimised by default, full screen when someone needs it.</h3>
-              <p>The widget sits on top of the project's own content. It starts as a small launcher and opens into a compact panel. People writing a long complaint can expand it to a wider view and shrink it back when they're done.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">05</span>
+              <h3>Out of the way until needed.</h3>
+              <p>It starts as a small launcher, opens into a compact panel, and expands to a wide view for long reports.</p>
             </div>
-            <figure class="stage pv-a rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div style="width:100%;max-width:360px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end">
                 <div class="mk mk-panel" style="max-width:none;padding:12px">
                   <div class="mk-head" style="margin-bottom:8px"><span class="mk-ava"><i></i></span><span class="mk-ctrl"><b></b><b></b></span></div>
@@ -196,14 +172,13 @@
               </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">06 · One home for the account</span>
-              <h3>Products, training, support and history share one sidebar.</h3>
-              <p>The client sells several tools and courses, so the account hub puts them all in one sidebar. The activity log can be filtered by date range, product and activity type, so a user can find a past action without scrolling through everything.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">06</span>
+              <h3>One home for the account.</h3>
+              <p>Products, marketplace, training, support and an activity log share one sidebar. The log filters by date, product and activity type.</p>
             </div>
-            <figure class="stage rv" data-d="80" style="margin:0">
+            <figure class="stage pv-a beat-vis" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:96px 1fr">
                 <div class="mk-side"><span class="logo"></span><i>Products</i><i>Marketplace</i><i>Training</i><i>Support</i><i class="on">Activity</i></div>
                 <div class="mk-main">
@@ -225,30 +200,29 @@
 
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">03</span><h2>What I'd do next</h2></div>
+        <div class="cs-label rv"><span class="mono">01</span><h2>What I'd do next</h2></div>
         <div class="prose">
-          <p class="rv">These come from reviewing the final screens, not from user testing.</p>
+          <p class="rv">From reviewing the final screens, not from user testing.</p>
           <ul>
-            <li class="rv"><span class="mono">→</span><span><b>Test with community members.</b> The people most likely to complain may read English as a second language or use a low-end phone. I'd test the complaint flow with them before anything else.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Guard contrast when admins pick colours.</b> Clients choose their own colours, so the panel should warn them when text and background fall below WCAG AA.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Let people follow up.</b> A reporter can't yet check on a complaint with their reference number. That's the next screen I'd design.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Test with community members.</b> Including people reading in a second language or on low-end phones.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Guard contrast when admins pick colours.</b> Warn when text and background fall below WCAG AA.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Let people follow up.</b> A screen to check a complaint with its reference number.</span></li>
           </ul>
         </div>
       </div>
     </section>
-
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">04</span><h2>Reflection</h2></div>
+        <div class="cs-label rv"><span class="mono">02</span><h2>Reflection</h2></div>
         <div class="prose">
-          <p class="big rv">The hardest part wasn't the AI. It was designing for someone who is anxious, opens this once, and needs to trust it on the first try.</p>
+          <p class="big rv">The hardest part wasn’t the AI. It was designing for someone who is anxious, opens this once, and needs to trust it on the first try.</p>
         </div>
       </div>
     </section>
 
     <nav class="wrap next-cs" aria-label="Next case study">
       <span class="mono">Next case study</span>
-      <a href="signage.html"><span class="t">A content platform for business screens</span> <span class="arr" aria-hidden="true">→</span></a>
+      <a href="signage.html"><span class="t">Digital signage: user dashboard and onboarding</span> <span class="arr" aria-hidden="true">→</span></a>
     </nav>
 
   </main>
