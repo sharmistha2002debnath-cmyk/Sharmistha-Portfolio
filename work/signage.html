@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Content platform for business screens · Sharmistha Debnath</title>
-  <meta name="description" content="Case study: the marketing website, onboarding and user dashboard for a platform businesses use to put content on their screens.">
+  <title>Digital signage: user dashboard and onboarding · Sharmistha Debnath</title>
+  <meta name="description" content="Case study: sign-in, sign-up and the user dashboard for a digital signage platform, with the design system and user flows.">
   <meta name="color-scheme" content="light">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,42 +28,39 @@
     <section class="cs-hero wrap">
       <a class="cta c-coral sm back" href="../index.html#work">← All work</a>
       <p class="mono rv">Case study 02</p>
-      <h1 class="cs-title rv">A content platform for <span class="serif">business screens</span></h1>
-      <p class="cs-intro rv">Shops and restaurants use it to put images, videos and web pages on their screens and change them from any device. I designed the public website, the onboarding and the dashboard customers use every day.</p>
+      <h1 class="cs-title rv">Digital signage: user dashboard and onboarding</h1>
+      <p class="cs-intro rv">A digital signage platform lets businesses put images, videos and web pages on their screens and update them from any device. I designed how a customer gets in, sign-in and sign-up, and the dashboard where they manage their content, devices and account.</p>
 
       <dl class="meta-grid rv">
         <div><dt class="mono">Role</dt><dd>UX/UI Designer</dd></div>
-        <div><dt class="mono">Scope</dt><dd>Website, onboarding, user dashboard</dd></div>
-        <div><dt class="mono">Platform</dt><dd>Responsive web, SaaS</dd></div>
-        <div><dt class="mono">Status</dt><dd>Live product</dd></div>
+        <div><dt class="mono">Scope</dt><dd>Sign-in and sign-up, user dashboard (14 screens), user flows, design system</dd></div>
+        <div><dt class="mono">Tools</dt><dd>Figma</dd></div>
+        <div><dt class="mono">Type</dt><dd>Client work, SaaS (live product)</dd></div>
       </dl>
+      <p class="cs-note rv">The original files weren't available to me, so the screens on this page are rebuilt from the shipped product and redrawn without branding.</p>
     </section>
 
     <div class="wrap rv">
       <figure class="stage" style="margin:0">
-        <div class="stage-pad pv-b" style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center;justify-items:center">
-          <div class="mk mk-site">
-            <div class="mk-site-nav"><span style="width:52px;height:8px;border-radius:4px;background:var(--line-strong);display:block"></span><span class="links"><span>Product</span><span>Industries</span><span>Pricing</span><span>FAQ</span></span></div>
-            <div class="mk-site-hero">
-              <div><h4>Your screens, updated from anywhere.</h4><span class="mk-b pri" style="display:inline-block">Book a demo</span></div>
-              <div class="mk-screen"></div>
-            </div>
-            <div class="mk-site-row"><div><b>Upload</b>Images, video</div><div><b>Link</b>Any screen</div><div><b>Publish</b>In seconds</div></div>
+        <div class="stage-pad pv-b sx-row">
+          <div class="sx-card">
+            <p class="sx-t">Sign in</p>
+            <span class="sx-l">Email</span><div class="sx-in">you@business.com</div>
+            <span class="sx-btn pri">Sign in with a passkey</span>
+            <span class="sx-btn">Sign in with email and password</span>
+            <p class="sx-legal">By clicking Sign In you agree to our terms and conditions</p>
           </div>
-          <div class="mk mk-app">
-            <div class="mk-side"><span class="logo"></span><i class="on">Gallery</i><i>Devices</i><i>URLs</i><i>Billing</i><i>Settings</i></div>
+          <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
             <div class="mk-main">
-              <div class="mk-top"><span class="mk-h" style="margin:0">Gallery</span><span class="mk-plus"><b>+</b></span></div>
-              <div class="mk-gal">
-                <span class="mk-tile t1"></span><span class="mk-tile t2 vid"></span><span class="mk-tile t3"></span><span class="mk-tile t4"></span>
-                <span class="mk-tile t5 vid"></span><span class="mk-tile t6"></span><span class="mk-tile t3"></span><span class="mk-tile t2"></span>
-                <span class="mk-tile t4"></span><span class="mk-tile t1 vid"></span><span class="mk-tile t6"></span><span class="mk-tile t5"></span>
-              </div>
+              <p class="mk-h">Uploading 3 of 10</p>
+              <div class="mk-file"><span class="th mk-tile t1"></span><div>menu-morning.jpg<small>2.4 MB</small><div class="mk-prog"><i style="width:100%"></i></div></div><small>Done</small></div>
+              <div class="mk-file"><span class="th mk-tile t2"></span><div>promo-loop.mp4<small>18 MB</small><div class="mk-prog"><i style="width:64%"></i></div></div><small>64%</small></div>
+              <div class="mk-actions"><span class="mk-b">Upload more</span><span class="mk-b pri">Go to Gallery</span></div>
             </div>
           </div>
         </div>
       </figure>
-      <p class="mono caption">Website and gallery. Redrawn without branding.</p>
+      <p class="mono caption">Sign-in and the upload flow. Redrawn without branding.</p>
     </div>
 
     <section class="cs-section">
@@ -71,8 +68,7 @@
         <div class="cs-label rv"><span class="mono">01</span><h2>The problem</h2></div>
         <div class="prose">
           <p class="big rv">The customers have screens, not design teams.</p>
-          <p class="rv">A café owner wants today's menu on the screen by the counter. They don't want to learn a content management system. The dashboard had to make three jobs simple: add content, link a screen, and publish.</p>
-          <p class="rv">The website had a related job: explain the product to the same people in plain words, and get them to book a demo or start an account.</p>
+          <p class="rv">They are businesses with screens, such as shops and restaurants. They needed to manage what appears on those screens without technical skills. The dashboard had to make three jobs simple: add content, link a screen, and keep the account in order.</p>
         </div>
       </div>
     </section>
@@ -82,10 +78,9 @@
         <div class="cs-label rv"><span class="mono">02</span><h2>What I designed</h2></div>
         <div class="prose">
           <ul>
-            <li class="rv"><span class="mono">A</span><span><b>Marketing website.</b> Product, industries, pricing, demo booking, FAQ and app download.</span></li>
-            <li class="rv"><span class="mono">B</span><span><b>Onboarding.</b> From sign-up to an account that's ready to add content and link a first screen.</span></li>
-            <li class="rv"><span class="mono">C</span><span><b>User dashboard.</b> Media gallery, upload flow, devices and URLs, and publishing.</span></li>
-            <li class="rv"><span class="mono">D</span><span><b>Account area.</b> Profile, security, billing and settings.</span></li>
+            <li class="rv"><span class="mono">A</span><span><b>Onboarding.</b> Sign-in with a passkey, sign-in with email and password, and account creation.</span></li>
+            <li class="rv"><span class="mono">B</span><span><b>The user dashboard.</b> Upload flow, device and URL pages, and an account area with profile, security, billing and settings.</span></li>
+            <li class="rv"><span class="mono">C</span><span><b>Design system and user flows.</b> Colour and text styles, reusable components, and flow maps that connect the screens.</span></li>
           </ul>
         </div>
       </div>
@@ -94,26 +89,98 @@
     <section class="cs-section">
       <div class="wrap">
         <div class="section-head rv">
-          <h2 class="section-title" style="font-size:clamp(32px,4.4vw,60px)">Design decisions</h2>
+          <h2 class="section-title">Onboarding</h2>
+          <span class="mono">03 screens</span>
+        </div>
+        <p class="cs-lede rv">The three screens share one card layout, so moving between them feels like one flow.</p>
+        <figure class="stage rv" style="margin:0">
+          <div class="stage-pad pv-b sx-row three">
+            <div class="sx-card">
+              <p class="sx-k">1 · Passkey</p>
+              <p class="sx-t">Sign in</p>
+              <span class="sx-l">Email</span><div class="sx-in">you@business.com</div>
+              <span class="sx-btn pri">Sign in with a passkey</span>
+              <span class="sx-btn">Sign in with email and password</span>
+            </div>
+            <div class="sx-card">
+              <p class="sx-k">2 · Email and password</p>
+              <p class="sx-t">Sign in</p>
+              <span class="sx-l">Email</span><div class="sx-in">you@business.com</div>
+              <span class="sx-l">Password</span><div class="sx-in">• • • • • • • •<i class="eye"></i></div>
+              <div class="sx-opts"><span class="sx-chk">Remember me</span><span class="sx-link">Forgot password?</span></div>
+              <span class="sx-btn pri">Sign In</span>
+              <span class="sx-btn">Sign in with a passkey</span>
+            </div>
+            <div class="sx-card">
+              <p class="sx-k">3 · Create account</p>
+              <p class="sx-t">Create your account</p>
+              <span class="sx-l">Email</span><div class="sx-in"></div>
+              <span class="sx-l">Password</span><div class="sx-in"></div>
+              <div class="sx-two"><div><span class="sx-l">First name</span><div class="sx-in"></div></div><div><span class="sx-l">Last name</span><div class="sx-in"></div></div></div>
+              <span class="sx-l">Company <em>(optional)</em></span><div class="sx-in"></div>
+              <span class="sx-btn pri">Sign Up</span>
+            </div>
+          </div>
+        </figure>
+        <p class="mono caption">Sign in with a passkey, then with email and password, then create an account.</p>
+
+        <div class="decisions" style="margin-top:56px">
+          <article class="decision text-only rv">
+            <span class="mono">01</span>
+            <h3>The passkey comes first.</h3>
+            <p>It is the filled button on the first screen, because a passkey needs no password to remember or leak. Email and password stays one click away for people who haven't set one up.</p>
+          </article>
+          <article class="decision text-only rv">
+            <span class="mono">02</span>
+            <h3>Ask for the email before anything else.</h3>
+            <p>One field, one decision, then the method. People aren't faced with a long form before they've chosen how to sign in.</p>
+          </article>
+          <article class="decision text-only rv">
+            <span class="mono">03</span>
+            <h3>Mark only what is optional.</h3>
+            <p>On the sign-up form, "Company" says "(optional)" and the other fields don't, so people can see the minimum at a glance.</p>
+          </article>
+          <article class="decision text-only rv">
+            <span class="mono">04</span>
+            <h3>Keep the legal line short and close to the button.</h3>
+            <p>"By clicking Sign In you agree to our terms and conditions" sits right under the buttons, so it is read at the moment of the decision. A divider separates it from the switch between sign-in and sign-up.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">04</span><h2>The user dashboard</h2></div>
+        <div class="prose">
+          <ul>
+            <li class="rv"><span class="mono">A</span><span><b>Upload flow.</b> Adding images and videos.</span></li>
+            <li class="rv"><span class="mono">B</span><span><b>Devices and URLs.</b> Linking screens and adding web pages.</span></li>
+            <li class="rv"><span class="mono">C</span><span><b>Account area.</b> Profile, security (password and passkeys), billing and settings.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap">
+        <div class="section-head rv">
+          <h2 class="section-title">Design decisions</h2>
           <span class="mono">06</span>
         </div>
 
         <div class="decisions">
           <article class="decision">
             <div class="rv">
-              <span class="mono">01 · Gallery first</span>
-              <h3>The dashboard opens on your content, not on settings.</h3>
-              <p>Signage is visual work. The first thing a customer sees is a wall of their own images and videos, which is what they came to change. Everything you can add, whether a device, media or a URL, lives under one "+" button at the top, so a new user has one place to start.</p>
+              <span class="mono">01 · One place to start</span>
+              <h3>One "+" button for everything you can add.</h3>
+              <p>Device, Medias and URL sit in one menu at the top, so a new user has one place to start.</p>
             </div>
             <figure class="stage pv-b rv" data-d="80" style="margin:0">
-              <div class="mk mk-app" style="grid-template-columns:1fr;max-width:380px">
-                <div class="mk-main">
-                  <div class="mk-top"><span class="mk-h" style="margin:0">Gallery</span>
-                    <span class="mk-plus"><b>+</b><span class="mk-menu"><i>Media</i><i>Device</i><i>URL</i></span></span></div>
-                  <div class="mk-gal">
-                    <span class="mk-tile t1"></span><span class="mk-tile t2 vid"></span><span class="mk-tile t3"></span><span class="mk-tile t4"></span>
-                    <span class="mk-tile t5 vid"></span><span class="mk-tile t6"></span><span class="mk-tile t3"></span><span class="mk-tile t2"></span>
-                  </div>
+              <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
+                <div class="mk-main" style="min-height:150px">
+                  <div class="mk-top"><span class="mk-h" style="margin:0">Devices</span>
+                    <span class="mk-plus"><b>+</b><span class="mk-menu"><i>Device</i><i>Medias</i><i>URL</i></span></span></div>
                 </div>
               </div>
             </figure>
@@ -122,8 +189,8 @@
           <article class="decision">
             <div class="rv">
               <span class="mono">02 · Upload that ends with a choice</span>
-              <h3>You see every file's progress, then decide where to go next.</h3>
-              <p>Customers can add up to ten files at once and see each one's thumbnail, size and progress. When the uploads finish, they choose between "Go to gallery" and "Upload more", so the flow never ends on a dead screen.</p>
+              <h3>An upload flow that shows progress and ends with a choice.</h3>
+              <p>Users can add up to ten files at once and see each file's thumbnail, size and progress. When uploads finish, they choose "Go to Gallery" or "Upload more".</p>
             </div>
             <figure class="stage pv-b rv" data-d="80" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:360px">
@@ -132,7 +199,7 @@
                   <div class="mk-file"><span class="th mk-tile t1"></span><div>menu-morning.jpg<small>2.4 MB</small><div class="mk-prog"><i style="width:100%"></i></div></div><small>Done</small></div>
                   <div class="mk-file"><span class="th mk-tile t2"></span><div>promo-loop.mp4<small>18 MB</small><div class="mk-prog"><i style="width:64%"></i></div></div><small>64%</small></div>
                   <div class="mk-file"><span class="th mk-tile t5"></span><div>offer-week.png<small>1.1 MB</small><div class="mk-prog"><i style="width:22%"></i></div></div><small>22%</small></div>
-                  <div class="mk-actions"><span class="mk-b">Upload more</span><span class="mk-b pri">Go to gallery</span></div>
+                  <div class="mk-actions"><span class="mk-b">Upload more</span><span class="mk-b pri">Go to Gallery</span></div>
                 </div>
               </div>
             </figure>
@@ -140,28 +207,9 @@
 
           <article class="decision">
             <div class="rv">
-              <span class="mono">03 · Publish by selecting</span>
-              <h3>Pick media, pick screens, and a bar counts both before you publish.</h3>
-              <p>Publishing doesn't need a separate builder. You select media and devices, and numbered badges show the order you picked them in. A bar at the bottom shows the count next to the Publish button, so you can check before anything goes live.</p>
-            </div>
-            <figure class="stage pv-b rv" data-d="80" style="margin:0">
-              <div class="mk mk-app" style="grid-template-columns:1fr;max-width:380px">
-                <div class="mk-main">
-                  <div class="mk-gal">
-                    <span class="mk-tile t1 sel"><span class="n">1</span></span><span class="mk-tile t2 vid"></span><span class="mk-tile t3 sel"><span class="n">2</span></span><span class="mk-tile t4"></span>
-                    <span class="mk-tile t5 vid sel"><span class="n">3</span></span><span class="mk-tile t6"></span><span class="mk-tile t3"></span><span class="mk-tile t2"></span>
-                  </div>
-                  <div class="mk-pubbar"><span>3 media · 2 screens</span><b>Publish</b></div>
-                </div>
-              </div>
-            </figure>
-          </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">04 · Empty states that teach</span>
+              <span class="mono">03 · Empty states that tell you what to do</span>
               <h3>An empty page explains the next step.</h3>
-              <p>A new account has no devices and no URLs. Instead of a blank table, those pages say what goes there and give one button to add the first one.</p>
+              <p>The Device, URL and passkey pages explain the next step when nothing has been added yet.</p>
             </div>
             <figure class="stage pv-b rv" data-d="80" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
@@ -170,8 +218,8 @@
                   <div class="mk-empty">
                     <span class="ic"></span>
                     <b style="font-weight:550">No screens linked yet</b>
-                    <span style="color:var(--muted);max-width:22em">Link a screen with its name and device ID, then publish to it from the gallery.</span>
-                    <span class="mk-b pri" style="margin-top:4px">Link a device</span>
+                    <span style="color:var(--muted);max-width:22em">Add a screen with its name and device ID.</span>
+                    <span class="mk-b pri" style="margin-top:4px">Add device</span>
                   </div>
                 </div>
               </div>
@@ -180,9 +228,9 @@
 
           <article class="decision">
             <div class="rv">
-              <span class="mono">05 · Limits you can see</span>
+              <span class="mono">04 · Usage you can see</span>
               <h3>Billing shows usage against the plan before it becomes a problem.</h3>
-              <p>Devices, media and storage each show as a bar against the plan limit. Customers can see when they're getting close, so an upgrade is their own decision and not a surprise error.</p>
+              <p>The billing page shows devices, media and storage as progress bars against plan limits, so users know when they are close to a limit before they upgrade.</p>
             </div>
             <figure class="stage pv-b rv" data-d="80" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
@@ -200,9 +248,9 @@
 
           <article class="decision">
             <div class="rv">
-              <span class="mono">06 · Settings made for screens</span>
-              <h3>Security and settings speak the customer's language.</h3>
-              <p>The security page checks password rules as you type and offers passkey sign-in as a second option. Settings cover the two things a screen owner actually changes: orientation, landscape or portrait, and how long each item stays on screen.</p>
+              <span class="mono">05 · Security options in one place</span>
+              <h3>Password rules check as you type, and passkeys are the second option.</h3>
+              <p>The security page offers a password change with a live checklist of password rules, and passkeys as a second option, with its own error state when adding one fails.</p>
             </div>
             <figure class="stage pv-b rv" data-d="80" style="margin:0">
               <div class="two-up" style="width:100%;max-width:420px">
@@ -215,13 +263,30 @@
                 </div>
                 <div class="mk mk-app" style="grid-template-columns:1fr">
                   <div class="mk-main">
-                    <p class="mk-h">Orientation</p>
-                    <div class="mk-orient">
-                      <div class="on"><i style="width:30px;height:18px"></i>Landscape</div>
-                      <div><i style="width:14px;height:24px"></i>Portrait</div>
-                    </div>
-                    <div class="mk-set" style="margin-top:8px"><div><b>Show each item</b></div><div class="mk-select">10 sec</div></div>
+                    <p class="mk-h">Passkeys</p>
+                    <div class="mk-err"><b>Couldn't add the passkey</b>Try again, or use your password for now.</div>
+                    <span class="mk-b pri" style="display:inline-block;margin-top:8px">Try again</span>
                   </div>
+                </div>
+              </div>
+            </figure>
+          </article>
+
+          <article class="decision">
+            <div class="rv">
+              <span class="mono">06 · Settings made for signage</span>
+              <h3>Settings cover what a screen owner actually changes.</h3>
+              <p>Users set screen orientation, landscape or portrait, and how long each item shows.</p>
+            </div>
+            <figure class="stage pv-b rv" data-d="80" style="margin:0">
+              <div class="mk mk-app" style="grid-template-columns:1fr;max-width:300px">
+                <div class="mk-main">
+                  <p class="mk-h">Orientation</p>
+                  <div class="mk-orient">
+                    <div class="on"><i style="width:30px;height:18px"></i>Landscape</div>
+                    <div><i style="width:14px;height:24px"></i>Portrait</div>
+                  </div>
+                  <div class="mk-set" style="margin-top:8px"><div><b>Show each item</b></div><div class="mk-select">10 sec</div></div>
                 </div>
               </div>
             </figure>
@@ -232,13 +297,29 @@
 
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">03</span><h2>What I'd do next</h2></div>
+        <div class="cs-label rv"><span class="mono">05</span><h2>Design system</h2></div>
         <div class="prose">
-          <p class="rv">These come from reviewing the final screens, not from user testing.</p>
+          <p class="rv">Because the original files were lost, I built the system from the screens: 28 colour styles and 11 text styles for the dashboard, and a set of components used on every screen.</p>
+          <p class="rv">The components include buttons, input fields, navigation items, badges, progress bars, tabs, toggles, plan cards and upload rows. The sign-in and sign-up screens use their own light theme and font, with buttons and inputs that have default, hover, focus, error and disabled states.</p>
+          <div class="ds-row rv" aria-hidden="true">
+            <span class="sx-btn pri">Default</span><span class="sx-btn pri hov">Hover</span><span class="sx-btn pri foc">Focus</span><span class="sx-btn err">Error</span><span class="sx-btn dis">Disabled</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">06</span><h2>User flows</h2></div>
+        <div class="prose">
+          <p class="rv">I mapped six flows so each journey can be followed on one page.</p>
           <ul>
-            <li class="rv"><span class="mono">→</span><span><b>Test device linking with first-time users.</b> Linking needs a name and an ID, and a wrong ID only gives a short error. A clearer message and help finding the ID would come first.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Check contrast on the dark theme.</b> Some labels and disabled fields are light grey on dark grey. I'd measure them against WCAG AA and adjust.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Design what happens after publishing.</b> The flow ends at the Publish button. Customers should be able to see what's playing on each screen right now.</span></li>
+            <li class="rv"><span class="mono">1</span><span>Sign in with a passkey, or with email and password</span></li>
+            <li class="rv"><span class="mono">2</span><span>Create an account</span></li>
+            <li class="rv"><span class="mono">3</span><span>Upload media</span></li>
+            <li class="rv"><span class="mono">4</span><span>Manage the account</span></li>
+            <li class="rv"><span class="mono">5</span><span>Add a passkey</span></li>
+            <li class="rv"><span class="mono">6</span><span>Billing and settings</span></li>
           </ul>
         </div>
       </div>
@@ -246,16 +327,41 @@
 
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">04</span><h2>Reflection</h2></div>
+        <div class="cs-label rv"><span class="mono">07</span><h2>Outcome</h2></div>
         <div class="prose">
-          <p class="big rv">Signage customers aren't designers, so the main job was to keep every step to one clear action.</p>
+          <p class="big rv">Delivered and launched.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">08</span><h2>What I'd do next</h2></div>
+        <div class="prose">
+          <p class="rv">These come from reviewing the final screens, not from testing.</p>
+          <ul>
+            <li class="rv"><span class="mono">→</span><span><b>Show password rules on sign-up.</b> The change-password page has a live checklist, but the sign-up form doesn't. People may only learn the rules after a failed attempt.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Design the error and loading states of onboarding.</b> The screens show the ideal path. A wrong password, an unknown email, a failed passkey prompt and a slow network each need their own message.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Test device linking with real users.</b> Linking a device needs a name and an ID, and a wrong ID gives only a short error. A clearer message and help finding the ID would help first-time users.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Check text contrast on the dark theme.</b> Some labels and disabled fields are light grey on dark grey. I'd run them against WCAG contrast ratios.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Let people choose their country code.</b> The phone field shows +91 only.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">09</span><h2>Reflection</h2></div>
+        <div class="prose">
+          <p class="big rv">Signage customers aren't designers, so the main job was to keep every step to one clear action, from the first sign-in to the last upload.</p>
         </div>
       </div>
     </section>
 
     <div class="wrap next-cs">
       <span class="mono">Next case study</span>
-      <a href="ai-disclosure.html">An AI assistant for public project disclosure <span class="arr" aria-hidden="true">→</span></a>
+      <a href="flight-booking.html">Tripmaza: flight search and booking app <span class="arr" aria-hidden="true">→</span></a>
     </div>
 
   </main>
