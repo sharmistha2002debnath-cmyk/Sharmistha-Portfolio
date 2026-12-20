@@ -2058,3 +2058,23 @@ body.fn main .sx-card p.sx-k { font-size: 10px !important; line-height: 1.3 !imp
 body.fn main .sx-card p.sx-legal { font-size: 9.5px !important; line-height: 1.4 !important; }
 .decision.text-only h3 { margin: 6px 0 0 !important; }
 .decision .ph { height: auto; min-height: 340px; }
+
+/* v62: real screens exported from Figma */
+.shot-stage { padding: 20px !important; aspect-ratio: auto !important; display: block !important; }
+@media (min-width: 900px) { .shot-stage { padding: 32px !important; } }
+.shot { margin: 0 auto; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(29,33,22,.08), 0 8px 24px rgba(29,33,22,.10); background: #fff; }
+.shot.phone { max-width: 300px; }
+.shot.phone img, .phones .shot img { border-radius: 22px; }
+.shot.card { max-width: 380px; }
+.shot-link { display: block; border-radius: 10px; }
+.shot-link:focus-visible { outline: 3px solid #1d2116; outline-offset: 4px; }
+.shot-row { display: grid; gap: 20px; align-items: start; }
+.shot-row.stack { gap: 16px; }
+@media (min-width: 700px) {
+  .shot-row.two { grid-template-columns: 1fr 1fr; align-items: center; }
+  .shot-row.three { grid-template-columns: repeat(3, 1fr); }
+}
+.shot-row.phones { max-width: 640px; margin: 0 auto; }
+.shot-row.phones .shot { max-width: 300px; }
+.shot-cap { display: block; margin-top: 12px; text-align: center; }
