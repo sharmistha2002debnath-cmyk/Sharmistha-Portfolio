@@ -2115,3 +2115,21 @@ body.fn main .glance .g p { font-size: 16px !important; line-height: 24px; font-
 @media (max-width: 600px) { .fn.cs .next-cs a span.arr { width: 36px !important; height: 36px !important; font-size: 17px !important; } }
 .glance:not(:has(+ .stats)), .stats { margin-bottom: 72px; }
 @media (min-width: 900px) { .glance:not(:has(+ .stats)), .stats { margin-bottom: 96px; } }
+
+/* v64: pixel tiles for every case + hover play */
+.fn-vis .dd-px { transition: transform .35s steps(3); }
+.fn-vis .dd-px g { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .fn-entry:hover .fn-vis .dd-px, .fn-entry:focus-within .fn-vis .dd-px { transform: translateY(-8px); }
+  .fn-entry:hover .px-d1, .fn-entry:focus-within .px-d1 { animation: pxSeq 1.2s steps(1) infinite; }
+  .fn-entry:hover .px-d2, .fn-entry:focus-within .px-d2 { animation: pxSeq 1.2s steps(1) .3s infinite; }
+  .fn-entry:hover .px-d3, .fn-entry:focus-within .px-d3 { animation: pxSeq 1.2s steps(1) .6s infinite; }
+  .fn-entry:hover .px-spark, .fn-entry:focus-within .px-spark { animation: pxBlink .8s steps(1) infinite; }
+  .fn-entry:hover .px-btn, .fn-entry:focus-within .px-btn { animation: pxBlink 1s steps(1) infinite; }
+  .fn-entry:hover .px-up, .fn-entry:focus-within .px-up { animation: pxUp .9s steps(3) infinite; }
+  .fn-entry:hover .px-fly, .fn-entry:focus-within .px-fly { animation: pxFly 1.6s steps(4) infinite; }
+}
+@keyframes pxSeq { 0% { opacity: .15; } 30% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes pxBlink { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
+@keyframes pxUp { 0% { transform: translateY(1px); } 100% { transform: translateY(-2px); } }
+@keyframes pxFly { 0% { transform: translate(0, 0); } 50% { transform: translate(2px, -1px); } 100% { transform: translate(0, 0); } }
