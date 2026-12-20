@@ -29,7 +29,7 @@
       <a class="cta c-coral sm back" href="../index.html#work">← All work</a>
       <p class="mono rv">Case study 03</p>
       <h1 class="cs-title rv">Tripmaza: flight search and booking app</h1>
-      <p class="cs-intro rv">Tripmaza is an Indian flight-booking product. My internship work covered the path from opening the app to paying for a ticket: Home, one-way and round-trip results, filters and sorting, flight details, offers, fare summary and rules, and traveller details. I designed it for iOS and Android and iterated each flow in rounds.</p>
+      <p class="cs-intro rv">Booking a flight is a long chain of decisions on a small screen. As a remote design intern at Tripmaza, an Indian travel startup, I designed that chain from Home to traveller details, for iOS and Android.</p>
 
       <dl class="meta-grid rv">
         <div><dt class="mono">Role</dt><dd>UX Design Intern (remote)</dd></div>
@@ -40,113 +40,149 @@
     </section>
 
     <div class="wrap rv">
-      <figure class="stage pv-b shot-stage" style="margin:0">
-              <div class="shot-row two phones"><div class="shot"><a class="shot-link" href="../assets/img/work/tm-home.webp" aria-label="Open full size: Home screen: Book cheapest flights, One Way and Round Trip tabs, New Delhi to Chennai, departure date, class and travellers, fare type chips, a Search button and recent searches"><img src="../assets/img/work/tm-home.webp" alt="Home screen: Book cheapest flights, One Way and Round Trip tabs, New Delhi to Chennai, departure date, class and travellers, fare type chips, a Search button and recent searches" width="786" height="1704" loading="lazy" decoding="async"></a></div><div class="shot"><a class="shot-link" href="../assets/img/work/tm-results.webp" aria-label="Open full size: One-way results for Delhi to Chennai: a date strip with fares, flight cards with times, duration, terminals and price per adult, and a bottom bar with Sort, Airlines, Time, Non-Stop and Filters"><img src="../assets/img/work/tm-results.webp" alt="One-way results for Delhi to Chennai: a date strip with fares, flight cards with times, duration, terminals and price per adult, and a bottom bar with Sort, Airlines, Time, Non-Stop and Filters" width="720" height="1600" loading="lazy" decoding="async"></a></div></div>
-            </figure>
-      <p class="mono caption">Home and one-way results, from the final Figma screens. Fares and flights are sample data.</p>
+      <figure class="stage" style="margin:0">
+        <div class="stage-pad pv-b ph-row">
+          <div class="ph">
+            <div class="ph-bar"><b>Book a flight</b></div>
+            <div class="ph-body">
+              <div class="ph-tabs"><span class="on">One Way</span><span>Round Trip</span></div>
+              <div class="ph-search">
+                <div class="ph-route"><div><small>From</small><b>CCU</b><span>Kolkata</span></div><i class="swap">⇄</i><div class="r"><small>To</small><b>BLR</b><span>Bengaluru</span></div></div>
+                <div class="ph-two"><div><small>Departure</small><b>12 Jan</b></div><div><small>Travellers · Class</small><b>1 · Economy</b></div></div>
+                <span class="ph-cta">Search flights</span>
+              </div>
+              <p class="ph-sec">Recent searches</p>
+              <div class="ph-chip">CCU → DEL · 20 Jan</div>
+            </div>
+            <div class="ph-nav"><i class="on">Home</i><i>Trips</i><i>Offers</i><i>Support</i></div>
+          </div>
+          <div class="ph">
+            <div class="ph-bar"><b>CCU → BLR</b><small>12 Jan · 1 adult</small></div>
+            <div class="ph-dates"><span>11 Jan<b>₹4,820</b></span><span class="on">12 Jan<b>₹4,510</b></span><span>13 Jan<b>₹4,975</b></span></div>
+            <div class="ph-body">
+              <div class="ph-flight"><div class="t"><b>06:10</b><span>2h 30m · Non-stop</span><b>08:40</b></div><div class="p">₹4,510<small>per adult</small></div><span class="off">Instant offer applied</span></div>
+              <div class="ph-flight"><div class="t"><b>09:45</b><span>2h 25m · Non-stop</span><b>12:10</b></div><div class="p">₹4,890<small>per adult</small></div></div>
+              <div class="ph-flight"><div class="t"><b>14:20</b><span>4h 55m · 1 stop</span><b>19:15</b></div><div class="p">₹4,640<small>per adult</small></div></div>
+            </div>
+            <div class="ph-filters"><i>Sort</i><i>Airlines</i><i>Time</i><i>Non-stop</i><i>Filters</i></div>
+          </div>
+        </div>
+      </figure>
+      <p class="mono caption">Home and one-way results. Simplified drawings with sample fares.</p>
     </div>
 
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">01</span><h2>The problem</h2></div>
-        <div class="prose">
-          <p class="big rv">Booking a flight is a long chain of decisions made on a small screen.</p>
-          <p class="rv">Where and when, which flight, what it really costs, and who is travelling. The risks I focused on:</p>
-          <ul>
-            <li class="rv"><span class="mono">A</span><span><b>Search is dense.</b> One form holds route, dates, class, travellers and fare type. If it feels heavy, people drop out before seeing results.</span></li>
-            <li class="rv"><span class="mono">B</span><span><b>Prices are hard to trust.</b> Fares change as add-ons, offers and passengers are added, so the total has to be visible and consistent at every step.</span></li>
-            <li class="rv"><span class="mono">C</span><span><b>Round trips double the complexity.</b> Two flights, two sets of filters, one combined price.</span></li>
-            <li class="rv"><span class="mono">D</span><span><b>Passenger forms are the longest step</b> and the place most likely to cause errors: names, ages, dates of birth.</span></li>
-          </ul>
-        </div>
-      </div>
+    <section class="wrap glance rv" aria-label="At a glance">
+      <div class="g"><span class="mono">The problem</span><p>A dense search form, prices that change at every step, and long passenger forms.</p></div>
+      <div class="g"><span class="mono">My part</span><p>Home, results, round trip, fares and traveller details, from first sketches to handoff.</p></div>
+      <div class="g"><span class="mono">The thread</span><p>At every step, people should know what they will pay.</p></div>
     </section>
-
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">02</span><h2>My role and scope</h2></div>
-        <div class="prose">
-          <p class="rv">I owned the screens for these flows, from first sketches to final screens, and prepared them for handoff.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">03</span><h2>Process</h2></div>
-        <div class="prose">
-          <ul>
-            <li class="rv"><span class="mono">1</span><span><b>Home and user flow.</b> I mapped three use cases for Home: a user happy with the auto-filled departure, a user who needs to change it, and a user scrolling for deals and help.</span></li>
-            <li class="rv"><span class="mono">2</span><span><b>One-way first.</b> I designed the one-way results and filters, then reused the patterns for round trip.</span></li>
-            <li class="rv"><span class="mono">3</span><span><b>Round trip in three rounds.</b> Each round tightened how two flights and one price are shown together.</span></li>
-            <li class="rv"><span class="mono">4</span><span><b>Details, offers and fares.</b> Flight details, an offers section, fare breakup and fare rules.</span></li>
-            <li class="rv"><span class="mono">5</span><span><b>Traveller details in four iterations,</b> ending with a calmer form that keeps the running total in view.</span></li>
-            <li class="rv"><span class="mono">6</span><span><b>Developer review.</b> The live site was compared with the design and notes were logged for developers.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <div class="wrap stats rv" role="list">
+      <div role="listitem"><b>3</b><span>rounds on round-trip results</span></div>
+      <div role="listitem"><b>4</b><span>iterations of traveller details</span></div>
+      <div role="listitem"><b>2</b><span>platforms, iOS and Android</span></div>
+    </div>
 
     <section class="cs-section">
       <div class="wrap">
         <div class="section-head rv">
-          <h2 class="section-title">Key design decisions</h2>
-          <span class="mono">05</span>
+          <h2 class="section-title">Five design moves</h2>
+          <span class="mono">From search to payment</span>
         </div>
-
         <div class="decisions">
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">01 · Home</span>
-              <h3>A Home screen that gets to search quickly.</h3>
-              <p>The search card sits at the top with One Way and Round Trip as tabs. Departure is auto-filled so the common case needs fewer taps. Class and travellers open as bottom sheets rather than new pages, so people keep their place. Recent searches, deals and help sit below the fold, so they don't compete with search. The bottom navigation has four items: Home, Trips, Offers and Support.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">01</span>
+              <h3>Search first, everything else below.</h3>
+              <p>The search card leads, with One Way and Round Trip as tabs and departure auto-filled. Class and travellers open as bottom sheets, so nobody loses their place. Deals and help wait below the fold.</p>
             </div>
-            <figure class="stage pv-b shot-stage rv rv" data-d="80" style="margin:0">
-              <div class="shot phone"><a class="shot-link" href="../assets/img/work/tm-class-sheet.webp" aria-label="Open full size: Home screen dimmed behind a "Choose a Class" bottom sheet with Economy, Premium Economy, Business and First Class, and a Continue button"><img src="../assets/img/work/tm-class-sheet.webp" alt="Home screen dimmed behind a "Choose a Class" bottom sheet with Economy, Premium Economy, Business and First Class, and a Continue button" width="786" height="1704" loading="lazy" decoding="async"></a></div>
+            <figure class="stage pv-b beat-vis" style="margin:0">
+              <div class="ph sheet">
+                <div class="ph-bar"><b>Book a flight</b></div>
+                <div class="ph-body">
+                  <div class="ph-tabs"><span class="on">One Way</span><span>Round Trip</span></div>
+                  <div class="ph-search"><div class="ph-route"><div><small>From</small><b>CCU</b><span>Kolkata</span></div><i class="swap">⇄</i><div class="r"><small>To</small><b>BLR</b><span>Bengaluru</span></div></div></div>
+                </div>
+                <div class="ph-sheet">
+                  <p class="ph-sec">Travellers and class</p>
+                  <div class="ph-count"><span>Adults<small>12+ yrs</small></span><b>– 1 +</b></div>
+                  <div class="ph-count"><span>Children<small>2–12 yrs</small></span><b>– 0 +</b></div>
+                  <div class="ph-pills"><i class="on">Economy</i><i>Premium</i><i>Business</i></div>
+                  <span class="ph-cta">Done</span>
+                </div>
+              </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">02 · Results</span>
-              <h3>Results that can be compared at a glance.</h3>
-              <p>Each flight card shows airline, departure and arrival times, duration, stops, terminals and the price per adult. A short green line shows the instant offer. A date strip lets people check nearby days without leaving the page. Sort, Airlines, Time, Non-stop and Filters sit in a fixed bottom bar so they stay reachable with one thumb.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">02</span>
+              <h3>Compare flights at a glance.</h3>
+              <p>Each card shows times, duration, stops and price per adult, with the instant offer in one green line. A date strip checks nearby days, and the filters stay within reach of one thumb.</p>
             </div>
-            <figure class="stage pv-b shot-stage rv" data-d="80" style="margin:0">
-              <div class="shot phone"><a class="shot-link" href="../assets/img/work/tm-fare-options.webp" aria-label="Open full size: Results with one flight card expanded to show a Regular Fare option: baggage, change fees, meal and seat, with a Book Now button"><img src="../assets/img/work/tm-fare-options.webp" alt="Results with one flight card expanded to show a Regular Fare option: baggage, change fees, meal and seat, with a Book Now button" width="720" height="1600" loading="lazy" decoding="async"></a></div>
+            <figure class="stage pv-b beat-vis" style="margin:0">
+              <div class="ph">
+                <div class="ph-dates"><span>11 Jan<b>₹4,820</b></span><span class="on">12 Jan<b>₹4,510</b></span><span>13 Jan<b>₹4,975</b></span></div>
+                <div class="ph-body">
+                  <div class="ph-flight"><div class="t"><b>06:10</b><span>2h 30m · Non-stop</span><b>08:40</b></div><div class="p">₹4,510<small>per adult</small></div><span class="off">Instant offer applied</span></div>
+                  <div class="ph-flight"><div class="t"><b>09:45</b><span>2h 25m · Non-stop</span><b>12:10</b></div><div class="p">₹4,890<small>per adult</small></div></div>
+                </div>
+                <div class="ph-filters"><i>Sort</i><i>Airlines</i><i>Time</i><i>Non-stop</i><i>Filters</i></div>
+              </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">03 · Round trip</span>
-              <h3>One price, two flights.</h3>
-              <p>In round trip, the user picks an onward and a return flight on one screen and sees the combined total in a sticky bottom bar. Across rounds the main change was the total fare: in round 2 it was made more prominent, and in round 3 the offer saving appears under it.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">03</span>
+              <h3>Two flights, one price.</h3>
+              <p>Onward and return are picked on one screen, with the combined total pinned at the bottom. Three rounds made that total bolder, then added the offer saving under it.</p>
             </div>
-            <figure class="stage pv-b shot-stage rv" data-d="80" style="margin:0">
-              <div class="shot phone"><a class="shot-link" href="../assets/img/work/tm-round-trip.webp" aria-label="Open full size: Round-trip results: tabs for the onward and return legs, flight cards, and a sticky bar with both selected flights, the total fare and Book Now"><img src="../assets/img/work/tm-round-trip.webp" alt="Round-trip results: tabs for the onward and return legs, flight cards, and a sticky bar with both selected flights, the total fare and Book Now" width="720" height="1600" loading="lazy" decoding="async"></a></div>
+            <figure class="stage pv-b beat-vis" style="margin:0">
+              <div class="ph">
+                <div class="ph-body">
+                  <div class="ph-split">
+                    <div><p class="ph-sec">Onward · 12 Jan</p><div class="ph-mini on"><b>06:10 → 08:40</b><span>₹4,510</span></div><div class="ph-mini"><b>09:45 → 12:10</b><span>₹4,890</span></div></div>
+                    <div><p class="ph-sec">Return · 18 Jan</p><div class="ph-mini"><b>07:30 → 10:05</b><span>₹4,720</span></div><div class="ph-mini on"><b>18:15 → 20:40</b><span>₹4,350</span></div></div>
+                  </div>
+                </div>
+                <div class="ph-total"><div><b>₹8,860</b><small class="save">You save ₹300 with offers</small></div><span class="ph-cta">Continue</span></div>
+              </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">04 · Fare transparency</span>
-              <h3>The price splits by passenger, and the rules sit next to it.</h3>
-              <p>The base fare breakup splits the price by passenger type, adult, children and infants, and shows the total. Fare rules sit next to it, so people can check refund rules before they commit.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">04</span>
+              <h3>No surprises in the fare.</h3>
+              <p>The fare breakup splits the price by passenger type, with fare rules right beside it, so refund terms are checked before paying.</p>
             </div>
-            <figure class="stage pv-b shot-stage rv" data-d="80" style="margin:0">
-              <div class="shot card"><a class="shot-link" href="../assets/img/work/tm-fare-breakup.webp" aria-label="Open full size: Fare breakup card: fare type partially refundable, base fare, taxes and fees, add-on services, coupon discount and total amount, with a Fare Rules button"><img src="../assets/img/work/tm-fare-breakup.webp" alt="Fare breakup card: fare type partially refundable, base fare, taxes and fees, add-on services, coupon discount and total amount, with a Fare Rules button" width="672" height="648" loading="lazy" decoding="async"></a></div>
+            <figure class="stage pv-b beat-vis" style="margin:0">
+              <div class="ph">
+                <div class="ph-tabs flat"><span class="on">Fare breakup</span><span>Fare rules</span></div>
+                <div class="ph-body">
+                  <div class="ph-line"><span>Adult × 2</span><b>₹9,020</b></div>
+                  <div class="ph-line"><span>Child × 1</span><b>₹4,060</b></div>
+                  <div class="ph-line"><span>Infant × 1</span><b>₹1,500</b></div>
+                  <div class="ph-line"><span>Taxes and fees</span><b>₹1,840</b></div>
+                  <div class="ph-line tot"><span>Total</span><b>₹16,420</b></div>
+                </div>
+              </div>
             </figure>
           </article>
-
-          <article class="decision">
-            <div class="rv">
-              <span class="mono">05 · Traveller details</span>
-              <h3>A form that feels shorter than it is.</h3>
-              <p>The form is grouped by passenger type, with the age picker and date-of-birth calendar opening as sheets. Offers and benefits sit in one collapsible area, and the total fare and Continue button stay pinned at the bottom.</p>
+          <article class="decision beat rv">
+            <div>
+              <span class="mono beat-n">05</span>
+              <h3>A long form that feels short.</h3>
+              <p>Travellers are grouped by type, the age and date pickers open as sheets, offers fold away, and the total and Continue stay pinned.</p>
             </div>
-            <figure class="stage pv-b shot-stage rv" data-d="80" style="margin:0">
-              <div class="shot phone"><a class="shot-link" href="../assets/img/work/tm-traveller-details.webp" aria-label="Open full size: Traveller details form grouped by Adult and Infant, with title, first and middle name and last name fields, a passport-name reminder, and a pinned total fare with Continue"><img src="../assets/img/work/tm-traveller-details.webp" alt="Traveller details form grouped by Adult and Infant, with title, first and middle name and last name fields, a passport-name reminder, and a pinned total fare with Continue" width="720" height="1600" loading="lazy" decoding="async"></a></div>
+            <figure class="stage pv-b beat-vis" style="margin:0">
+              <div class="ph">
+                <div class="ph-body">
+                  <p class="ph-sec">Adult 1</p>
+                  <div class="ph-in">First name</div><div class="ph-in">Last name</div>
+                  <p class="ph-sec">Child 1</p>
+                  <div class="ph-in">Full name</div><div class="ph-in dob">Date of birth <i>▾</i></div>
+                  <div class="ph-acc">Offers and benefits <i>+</i></div>
+                </div>
+                <div class="ph-total"><div><b>₹16,420</b><small>2 adults · 1 child · 1 infant</small></div><span class="ph-cta">Continue</span></div>
+              </div>
             </figure>
           </article>
         </div>
@@ -155,53 +191,37 @@
 
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">04</span><h2>Iterations</h2></div>
+        <div class="cs-label rv"><span class="mono">01</span><h2>Working with developers</h2></div>
+        <div class="prose">
+          <p class="rv">I compared the live build with the design and logged every difference for developers. A Specs page set typography and icon rules (Inter, icon colour and stroke width) so the build stayed consistent.</p>
+        </div>
+      </div>
+    </section>
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <div class="cs-label rv"><span class="mono">02</span><h2>What I'd do differently</h2></div>
         <div class="prose">
           <ul>
-            <li class="rv"><span class="mono">3×</span><span><b>Round-trip results.</b> Three rounds, mostly on how the combined price and the offer saving are shown.</span></li>
-            <li class="rv"><span class="mono">4×</span><span><b>Traveller details.</b> Four rounds, ending with a version that makes the form easier to scan.</span></li>
-            <li class="rv"><span class="mono">2×</span><span><b>Home.</b> First versions on iOS and Android, then final screens aligned across both platforms.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Test with real fares from the start.</b> Some mock-up totals didn't add up; real data would have caught it sooner.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Build components first.</b> The status bar, flight card and total bar should have been shared components.</span></li>
+            <li class="rv"><span class="mono">→</span><span><b>Test with real travellers.</b> A quick usability test of search and traveller details.</span></li>
           </ul>
         </div>
       </div>
     </section>
-
     <section class="cs-section">
       <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">05</span><h2>Working with developers</h2></div>
-        <div class="prose">
-          <p class="rv">I compared the live build with the design and kept a log of differences for developers to fix. Typography and icon rules (Inter, icon colour and stroke width) were written up on a Specs page so the build stayed consistent.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">06</span><h2>What I'd do differently</h2></div>
-        <div class="prose">
-          <ul>
-            <li class="rv"><span class="mono">→</span><span><b>Check fare totals sooner.</b> Some mock-up totals did not add up. Real fare data would have caught that earlier, so I would test with real fares from the start.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Build components earlier.</b> This was my first project, and screens were built one at a time. I would now start with shared components for the status bar, flight card and total bar.</span></li>
-            <li class="rv"><span class="mono">→</span><span><b>Test with real travellers.</b> The decisions here came from design review. I would add a quick usability test of search and traveller details.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><span class="mono">07</span><h2>What I learned</h2></div>
+        <div class="cs-label rv"><span class="mono">03</span><h2>What I learned</h2></div>
         <div class="prose">
           <p class="big rv">The hardest part of a booking flow is trust in the price.</p>
-          <p class="rv">Every decision came back to one question: does the person know what they will pay at this step? Working remotely as an intern also taught me to document decisions clearly, because developers and reviewers read the files without me in the room.</p>
+          <p class="rv">Working remotely also taught me to document decisions clearly, because developers read the files without me in the room.</p>
         </div>
       </div>
     </section>
-
-    <div class="wrap next-cs">
+    <nav class="wrap next-cs" aria-label="Next case study">
       <span class="mono">Next case study</span>
-      <a href="ai-disclosure.html">An AI assistant for public project disclosure <span class="arr" aria-hidden="true">→</span></a>
-    </div>
+      <a href="ai-disclosure.html"><span class="t">An AI assistant for public project disclosure</span> <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
 
   </main>
 
