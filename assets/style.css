@@ -2247,3 +2247,40 @@ main { counter-reset: sec; }
   .next-cs a .arr { transition: transform 700ms var(--ease-expo); }
   .next-cs a:hover .arr, .next-cs a:focus-visible .arr { transform: translateX(8px); }
 }
+
+/* ===== v66: About — layered portrait and a stronger lead ===== */
+.fn-portrait { position: relative; max-width: 340px; margin: 12px 0 24px; isolation: isolate; }
+.fn-portrait-bg {
+  position: absolute; z-index: -1; inset: 22px -22px -22px 22px;
+  background: #cfd9c6;
+  background-image: linear-gradient(rgba(29,33,22,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(29,33,22,.06) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.fn-portrait .fn-polaroid { max-width: none; transform: rotate(-2deg) !important; transition: transform 900ms var(--ease-expo); }
+.fn-polaroid::before, .fn-polaroid::after {
+  content: ""; position: absolute; z-index: 2; top: -12px; width: 84px; height: 24px;
+  background: rgba(212, 178, 106, 0.72);
+  -webkit-mask: linear-gradient(90deg, transparent 0 3px, #000 3px calc(100% - 3px), transparent calc(100% - 3px));
+}
+.fn-polaroid::before { left: -18px; transform: rotate(-32deg); }
+.fn-polaroid::after { right: -18px; transform: rotate(28deg); }
+.fn-bfly { position: absolute; z-index: 3; right: -34px; bottom: 54px; width: 66px; height: 66px; transform: rotate(12deg); }
+.fn-bfly .w-l, .fn-bfly .w-r { transform-box: fill-box; }
+.fn-bfly .w-l { transform-origin: 100% 50%; } .fn-bfly .w-r { transform-origin: 0% 50%; }
+@media (prefers-reduced-motion: no-preference) {
+  .fn-portrait:hover .fn-polaroid { transform: rotate(0deg) translateY(-4px) !important; }
+  .fn-portrait:hover .w-l, .fn-portrait:hover .w-r { animation: v66flap .6s steps(2) infinite; }
+  @keyframes v66flap { 50% { transform: scaleX(.35); } }
+}
+@media (prefers-reduced-motion: reduce) { .fn-portrait .fn-polaroid { transition: none; } }
+/* Lead becomes a display statement: scale contrast against the timeline */
+#about .fn-lead {
+  font-family: var(--head, "Dosis", sans-serif) !important; font-weight: 600 !important;
+  font-size: 22px !important; line-height: 30px !important; letter-spacing: 0 !important;
+  color: var(--ink); max-width: 30ch; margin: 0 0 40px;
+}
+@media (max-width: 899px) {
+  .fn-portrait { max-width: 300px; margin-left: 8px; }
+  .fn-bfly { right: -20px; width: 52px; height: 52px; }
+  #about .fn-lead { font-size: 20px !important; line-height: 28px !important; }
+}
