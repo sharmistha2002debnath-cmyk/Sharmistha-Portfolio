@@ -2358,3 +2358,19 @@ main { counter-reset: sec; }
 .kw-ini { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 1.5px solid var(--ink);
   font: 700 14px/1 var(--head, "Dosis", sans-serif); color: var(--ink); letter-spacing: 0.02em; }
 .kw-ini.c-sage { background: #cfd9c6; } .kw-ini.c-ochre { background: #ecdcb4; } .kw-ini.c-clay { background: #e8cfc6; }
+
+/* ===== v69: Kind words — calmer editorial layout, no boxes ===== */
+#words .kw { display: grid; grid-template-columns: 1fr; grid-template-rows: auto !important; gap: var(--s6) !important; margin-bottom: var(--s6) !important; align-items: start; }
+@media (min-width: 900px) { #words .kw { grid-template-columns: 1.5fr 1fr; gap: var(--s10) !important; } #words .kw .kw-lead { grid-row: auto; } }
+#words .kw .kw-q, #words .kw .kw-lead { background: transparent !important; border: 0 !important; padding: 0 !important; overflow: visible; gap: var(--s3); justify-content: flex-start; }
+#words .kw .kw-q::before { content: none; }
+#words .kw .kw-lead::before { content: none; }
+#words .kw .kw-lead { border-left: 3px solid var(--accent) !important; padding-left: var(--s4) !important; }
+#words .kw .kw-lead blockquote { font-size: 22px !important; line-height: 32px !important; max-width: 34ch; }
+@media (min-width: 900px) { #words .kw .kw-lead blockquote { font-size: 26px !important; line-height: 38px !important; } }
+.kw-side { display: grid; gap: var(--s5); }
+#words .kw .kw-side .kw-q { border-top: 1px solid var(--soft-line, #e2dccd) !important; padding-top: var(--s3) !important; }
+#words .kw-side .kw-q blockquote { font-size: 17px !important; line-height: 26px !important; }
+
+.kw-ini { width: 36px; height: 36px; font-size: 13px; border-width: 1px; }
+@media (max-width: 899px) { #words .kw .kw-lead { padding-left: var(--s3) !important; } }
