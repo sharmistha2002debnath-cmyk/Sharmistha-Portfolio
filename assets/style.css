@@ -2205,3 +2205,45 @@ main { counter-reset: sec; }
   .rv { transform: none; transition: none; }
   .fn-entry { transition: none; }
 }
+
+/* ===== v65b: case page polish ===== */
+/* Layered depth in the hero: a large outlined case number behind the title */
+.cs-hero { position: relative; isolation: isolate; }
+.cs-hero[data-n]::after {
+  content: attr(data-n); content: attr(data-n) / ""; position: absolute; z-index: -1; pointer-events: none;
+  right: var(--gutter, 24px); top: 24px;
+  font: 700 clamp(120px, 20vw, 280px)/0.85 var(--head, "Dosis", sans-serif);
+  color: transparent; -webkit-text-stroke: 1.5px rgba(29, 33, 22, 0.10);
+}
+@media (max-width: 699px) { .cs-hero[data-n]::after { top: 8px; font-size: 120px; } }
+
+/* Scale contrast: big step numbers next to the move titles */
+.decision.beat .beat-n {
+  display: block; margin-bottom: 12px;
+  font: 600 40px/1 var(--head, "Dosis", sans-serif) !important; letter-spacing: 0 !important;
+  color: var(--accent, #a8604f); font-variant-numeric: tabular-nums;
+}
+
+/* Depth inside the drawing panels: a soft light wash, no shadows */
+.beat-vis, .cs-hero .stage { position: relative; isolation: isolate; }
+.beat-vis::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+  background: radial-gradient(60% 55% at 50% 45%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%);
+}
+
+/* One scroll-driven motion: each drawing settles into its panel as it scrolls in */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .beat-vis > * {
+      animation: v65settle linear both;
+      animation-timeline: view(); animation-range: entry 10% cover 45%;
+    }
+    @keyframes v65settle { from { transform: translateY(32px) scale(0.96); opacity: 0.4; } to { transform: none; opacity: 1; } }
+  }
+}
+
+/* Next case: slow arrow slide */
+@media (prefers-reduced-motion: no-preference) {
+  .next-cs a .arr { transition: transform 700ms var(--ease-expo); }
+  .next-cs a:hover .arr, .next-cs a:focus-visible .arr { transform: translateX(8px); }
+}
