@@ -2337,3 +2337,24 @@ main { counter-reset: sec; }
 .cs-also { margin-top: var(--s4) !important; margin-bottom: 0 !important; }
 .next-cs { padding-block: var(--s8) var(--s10) !important; }
 @media (min-width: 900px) { .next-cs { padding-block: var(--s10) 96px !important; } }
+
+/* ===== v68: Kind words — one lead quote, two supporting ===== */
+#words .kw { display: grid; gap: var(--s3) !important; grid-template-columns: 1fr; margin-bottom: var(--s5) !important; }
+@media (min-width: 900px) {
+  #words .kw { grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: var(--s3) var(--s4) !important; align-items: stretch; }
+  #words .kw .kw-lead { grid-row: 1 / span 2; }
+}
+#words .kw > figure:nth-child(2) { margin-top: 0 !important; }
+#words .kw .kw-q { display: flex; flex-direction: column; justify-content: space-between; gap: var(--s3);
+  padding: var(--s5) var(--s4) var(--s4) !important; margin: 0; background: #fffefa !important; border: 1px solid var(--soft-line, #e7e2d6) !important; }
+#words .kw .kw-q blockquote { margin: 0 !important; font-size: 18px !important; line-height: 26px !important; }
+#words .kw .kw-lead { background: #f7f3e8 !important; padding: var(--s6) var(--s5) var(--s5) !important; }
+#words .kw .kw-lead blockquote { font-size: 22px !important; line-height: 32px !important; }
+@media (min-width: 900px) { #words .kw .kw-lead blockquote { font-size: 26px !important; line-height: 36px !important; } }
+#words .kw .kw-lead::before { font-size: 220px; top: -8px; opacity: 0.18; }
+.kw-hl { background: linear-gradient(transparent 62%, rgba(212, 178, 106, 0.55) 62%, rgba(212, 178, 106, 0.55) 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+#words .kw figcaption { display: flex; align-items: center; gap: 12px; font-size: 13px !important; line-height: 18px; color: var(--muted); margin: 0; }
+#words .kw figcaption b { display: block; font-size: 14px; line-height: 20px; color: var(--ink); font-weight: 600; }
+.kw-ini { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 1.5px solid var(--ink);
+  font: 700 14px/1 var(--head, "Dosis", sans-serif); color: var(--ink); letter-spacing: 0.02em; }
+.kw-ini.c-sage { background: #cfd9c6; } .kw-ini.c-ochre { background: #ecdcb4; } .kw-ini.c-clay { background: #e8cfc6; }
