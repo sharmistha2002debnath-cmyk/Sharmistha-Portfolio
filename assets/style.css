@@ -2382,3 +2382,25 @@ main { counter-reset: sec; }
 .cta.cta-ghost { background: transparent !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; box-shadow: none !important; }
 .cta.cta-ghost:hover, .cta.cta-ghost:focus-visible { background: var(--ink) !important; color: #fffdf7 !important; }
 .sr-meta { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ===== v73: hobby print card — compact, labelled, hard offset instead of blur ===== */
+.film-print { width: min(400px, 100%) !important; padding: 0 !important; background: #fffefa !important;
+  border: 1.5px solid var(--ink) !important; box-shadow: 6px 6px 0 #ece2c8 !important; }
+.film-print:has(.t-rose:not([hidden])) { box-shadow: 6px 6px 0 #e8d2cc !important; }
+.film-print:has(.t-sage:not([hidden])) { box-shadow: 6px 6px 0 #d3dcc8 !important; }
+.film-shot:not([hidden]) { display: grid; grid-template-columns: 128px 1fr; align-items: stretch; }
+.film-pic { aspect-ratio: auto !important; min-height: 128px; min-width: 0; border-right: 1.5px solid var(--ink); }
+.film-pic svg { width: 84px !important; }
+.film-cap { display: flex !important; flex-direction: column; justify-content: center; gap: 4px !important;
+  margin: 0 !important; padding: var(--s3) var(--s3) !important; font-size: 14px !important; line-height: 20px !important; color: var(--muted) !important; }
+.film-cap::before { font: 500 12px/16px var(--body, "Geist", sans-serif); letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+.film-print[data-at="0"] .film-cap::before { content: "Frame 1 of 3"; content: "Frame 1 of 3" / ""; }
+.film-print[data-at="1"] .film-cap::before { content: "Frame 2 of 3"; content: "Frame 2 of 3" / ""; }
+.film-print[data-at="2"] .film-cap::before { content: "Frame 3 of 3"; content: "Frame 3 of 3" / ""; }
+.film-cap b { font-size: 20px !important; line-height: 26px !important; }
+.film-cap span { font-family: var(--hand, "Caveat", cursive); font-size: 22px; line-height: 26px; color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .film-shot.pop { animation: v73pop 600ms var(--ease-expo) both; }
+  @keyframes v73pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 760px) { .film-shot:not([hidden]) { grid-template-columns: 104px 1fr; } .film-pic svg { width: 68px !important; } }
