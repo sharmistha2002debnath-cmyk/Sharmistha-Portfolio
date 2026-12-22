@@ -2404,3 +2404,6 @@ main { counter-reset: sec; }
   @keyframes v73pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 }
 @media (max-width: 760px) { .film-shot:not([hidden]) { grid-template-columns: 104px 1fr; } .film-pic svg { width: 68px !important; } }
+
+/* v74: no frame pre-heading on the hobby card */
+.film-print .film-cap::before { content: none !important; }
