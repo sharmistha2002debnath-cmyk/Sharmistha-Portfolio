@@ -2374,3 +2374,11 @@ main { counter-reset: sec; }
 
 .kw-ini { width: 36px; height: 36px; font-size: 13px; border-width: 1px; }
 @media (max-width: 899px) { #words .kw .kw-lead { padding-left: var(--s3) !important; } }
+
+/* ===== v72: no section numbers; resume download ===== */
+.fn-sec .fn-head::before { content: none !important; }
+.cs-label h2 { margin-top: 0 !important; }
+.fn-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s2); }
+.cta.cta-ghost { background: transparent !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; box-shadow: none !important; }
+.cta.cta-ghost:hover, .cta.cta-ghost:focus-visible { background: var(--ink) !important; color: #fffdf7 !important; }
+.sr-meta { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
