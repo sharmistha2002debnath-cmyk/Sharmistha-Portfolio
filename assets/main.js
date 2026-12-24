@@ -231,11 +231,32 @@
     print.setAttribute("data-at", String(n));
     print.hidden = false;
   }
+  function hide() {
+    if (cur === -1) return;
+    cur = -1;
+    frames.forEach(function (f) { f.setAttribute("aria-pressed", "false"); });
+    shots.forEach(function (s) { s.hidden = true; s.classList.remove("pop"); });
+    print.hidden = true;
+  }
+  var strip = box.querySelector(".film-strip");
+  var pinned = false, lastPointer = "mouse";
   frames.forEach(function (f, k) {
-    f.addEventListener("click", function () { show(k); });
-    f.addEventListener("focus", function () { show(k); });
+    f.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType; });
+    f.addEventListener("click", function () {
+      if (lastPointer === "mouse") { show(k); return; }
+      /* touch or keyboard: tap toggles and stays put */
+      if (pinned && cur === k) { pinned = false; hide(); } else { pinned = true; show(k); }
+      lastPointer = "mouse";
+    });
+    f.addEventListener("focus", function () { if (f.matches(":focus-visible")) { pinned = true; show(k); } });
+    f.addEventListener("blur", function () {
+      setTimeout(function () { if (!strip.contains(document.activeElement) && !strip.matches(":hover")) { pinned = false; hide(); } }, 0);
+    });
     f.addEventListener("mouseenter", function () { show(k); });
   });
+  strip.addEventListener("mouseleave", function () { if (!pinned) hide(); });
+  document.addEventListener("pointerdown", function (e) { if (pinned && !strip.contains(e.target)) { pinned = false; hide(); } });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cur !== -1) { pinned = false; hide(); } });
 })();
 
 /* Notebook: desk colour, active index entry and tab follow the section in view */
