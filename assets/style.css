@@ -2483,3 +2483,12 @@ main { counter-reset: sec; }
   #about .fn-lead { max-width: 30ch; }
 }
 #about .fn-lead .kw-hl { background: linear-gradient(transparent 60%, rgba(212,178,106,.55) 60%, rgba(212,178,106,.55) 92%, transparent 92%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* v80: more air between timeline steps */
+@media (min-width: 900px) {
+  .fn-trail.fn-trail-x { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: var(--s8) !important; }
+  .fn-trail.fn-trail-x .yr { font-size: 23px !important; white-space: nowrap; }
+}
+@media (min-width: 900px) and (max-width: 1279px) {
+  .fn-trail.fn-trail-x { grid-template-columns: repeat(2, auto); justify-content: start; row-gap: var(--s7) !important; column-gap: var(--s10) !important; }
+  .fn-trail.fn-trail-x::before { display: none !important; }
+}
