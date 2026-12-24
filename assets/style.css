@@ -2463,3 +2463,23 @@ main { counter-reset: sec; }
 }
 /* keep pixel art crisp: no rotation on the blob or the art */
 .film-shot .film-pic, .film-shot .film-pic svg { transform: none !important; }
+
+/* v79: About rebalanced — photo + intro side by side, journey runs full width below */
+@media (min-width: 900px) {
+  #about .fn-about-grid { grid-template-columns: 5fr 7fr; align-items: center; }
+  #about .fn-lead { font-size: 28px !important; line-height: 40px !important; max-width: 24ch; }
+  .fn-trail.fn-trail-x { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s4);
+    margin: var(--s10) 0 0 !important; padding: var(--s4) 0 0 !important; }
+  .fn-trail.fn-trail-x::before { left: 0 !important; right: 0; top: 7px !important; bottom: auto !important;
+    width: auto !important; height: 0 !important; background: none !important; mask: none !important; -webkit-mask: none !important;
+    border-top: 1.5px dashed #1d2116; }
+  .fn-trail.fn-trail-x li { padding: 0 !important; }
+  .fn-trail.fn-trail-x li::before { left: 0 !important; top: -32px !important; }
+  .fn-trail.fn-trail-x li.now { background: none; }
+}
+@media (max-width: 899px) { .fn-trail.fn-trail-x { margin-top: var(--s6) !important; } }
+@media (min-width: 900px) {
+  #about .fn-about-grid { grid-template-columns: 400px 1fr; gap: var(--s10) !important; }
+  #about .fn-lead { max-width: 30ch; }
+}
+#about .fn-lead .kw-hl { background: linear-gradient(transparent 60%, rgba(212,178,106,.55) 60%, rgba(212,178,106,.55) 92%, transparent 92%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
