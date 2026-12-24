@@ -67,6 +67,16 @@
       <div class="g"><span class="mono">My part</span><p>Sign-in and sign-up, 14 dashboard screens, user flows and a design system.</p></div>
       <div class="g"><span class="mono">Outcome</span><p>Delivered and launched.</p></div>
     </section>
+    <section class="wrap cs-q rv" aria-labelledby="q-title">
+      <h2 id="q-title">How do you make screen management simple for people who don’t do tech?</h2>
+      <p>Shop and restaurant owners update their screens between serving customers. Every step had to be one clear action they could finish without help.</p>
+    </section>
+    <section class="cs-section cs-process">
+      <div class="wrap">
+        <div class="section-head rv"><h2 class="section-title">How I worked</h2></div>
+        <ol class="cs-steps"><li class="rv"><h3>The way in</h3><p>Passkey sign-in, a short sign-up form, and the password and passkey settings.</p></li><li class="rv"><h3>14 dashboard screens</h3><p>Devices, media, URLs, uploads, billing and settings, connected by six user flows from first sign-in to billing.</p></li><li class="rv"><h3>Rebuild the system</h3><p>The original files were lost, so I rebuilt the design system from the shipped screens: 28 colour styles, 11 text styles, and shared components with all their states.</p></li></ol>
+      </div>
+    </section>
 
     <section class="cs-section">
       <div class="wrap">
@@ -79,7 +89,8 @@
             <div>
               <span class="mono beat-n">01</span>
               <h3>Passkey first, password one click away.</h3>
-              <p>Sign-in asks for the email, then offers one filled button: sign in with a passkey, with nothing to remember or leak. Email and password stays right below for anyone without one.</p>
+              <p>Sign-in asks for the email, then offers one filled button: sign in with a passkey. Email and password stays right below.</p>
+              <p class="why"><b>Why</b> A passkey has nothing to remember or leak. Keeping the password one click away means nobody gets stuck.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="stage-pad sx-row one"><div class="sx-card">
@@ -95,7 +106,8 @@
             <div>
               <span class="mono beat-n">02</span>
               <h3>Sign-up shows the minimum.</h3>
-              <p>Only "Company" is marked optional, so the required fields are clear at a glance. The terms line sits right under the button, where the decision happens.</p>
+              <p>Only “Company” is marked optional, and the terms line sits right under the button.</p>
+              <p class="why"><b>Why</b> Marking the one exception is clearer than starring every required field. The terms sit where the decision happens.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="stage-pad sx-row one"><div class="sx-card">
@@ -113,7 +125,8 @@
             <div>
               <span class="mono beat-n">03</span>
               <h3>Uploads end with a choice.</h3>
-              <p>Up to ten files at once, each with its thumbnail, size and progress. When they finish, people choose: "Go to Gallery" or "Upload more".</p>
+              <p>Up to ten files at once, each with its thumbnail, size and progress. When they finish: “Go to Gallery” or “Upload more”.</p>
+              <p class="why"><b>Why</b> Owners upload in batches. Ending with a choice saves a trip back through the menu.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:360px">
@@ -132,6 +145,7 @@
               <span class="mono beat-n">04</span>
               <h3>Empty pages say what to do next.</h3>
               <p>The Device, URL and passkey pages explain the next step instead of showing a blank page.</p>
+              <p class="why"><b>Why</b> A new account is mostly empty. A blank page looks broken; a next step gets people moving.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
@@ -151,7 +165,8 @@
             <div>
               <span class="mono beat-n">05</span>
               <h3>Limits show up before they bite.</h3>
-              <p>Billing shows devices, media and storage as bars against the plan, so people see a limit coming before they need to upgrade.</p>
+              <p>Billing shows devices, media and storage as bars against the plan.</p>
+              <p class="why"><b>Why</b> A bar shows how close you are at a glance, so a limit never stops an upload by surprise.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="mk mk-app" style="grid-template-columns:1fr;max-width:340px">
@@ -171,6 +186,7 @@
               <span class="mono beat-n">06</span>
               <h3>Security without a manual.</h3>
               <p>Password rules tick off as you type. Passkeys are the second option, with their own clear error when adding one fails.</p>
+              <p class="why"><b>Why</b> Rules that only appear after a failed attempt feel like a trap. Live feedback prevents the failure.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="two-up" style="width:100%;max-width:420px">
@@ -196,17 +212,15 @@
       </div>
     </section>
 
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><h2>Behind the screens</h2></div>
-        <div class="prose">
-          <p class="rv">The original files were lost, so I rebuilt the system from the shipped screens: 28 colour styles, 11 text styles, and shared components with default, hover, focus, error and disabled states. Six user flows connect the screens, from first sign-in to billing.</p>
-          <div class="ds-row rv" aria-hidden="true">
-            <span class="sx-btn pri">Default</span><span class="sx-btn pri hov">Hover</span><span class="sx-btn pri foc">Focus</span><span class="sx-btn err">Error</span><span class="sx-btn dis">Disabled</span>
-          </div>
-        </div>
+    
+    <section class="cs-section cs-vl">
+      <div class="wrap">
+        <div class="section-head rv"><h2 class="section-title">The look and feel, and why</h2></div>
+        <p class="vl-intro rv">People open this between other jobs, so the system stays quiet and the next action stands out.</p>
+        <div class="vl-grid"><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-parts"><span class="p-btn">Sign in with a passkey</span><span class="p-ghost">Sign in with email and password</span></div></div><h3>One filled button</h3><p>The main action on a screen gets the filled button; the alternative sits below it, lighter.</p><p class="why"><b>Why</b> When only one thing looks clickable first, nobody has to decide where to start.</p></article><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-type"><b>Page title</b><strong>Section</strong><span>Body text for settings and help</span><em>LABEL</em></div></div><h3>11 text styles</h3><p>Eleven text styles cover every screen, from page titles to field labels.</p><p class="why"><b>Why</b> A small scale keeps the hierarchy obvious and stops each of the 14 screens from drifting into its own look.</p></article><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-states"><i>Default</i><i class="h">Hover</i><i class="f">Focus</i><i class="e">Error</i><i class="d">Disabled</i></div></div><h3>Every state designed</h3><p>Every shared component has default, hover, focus, error and disabled states.</p><p class="why"><b>Why</b> People need to see what’s clickable, where they are and what went wrong. Designing each state up front means developers don’t have to guess.</p></article></div>
       </div>
     </section>
+<section class="wrap cs-outcome rv" aria-label="Outcome"><p class="cs-out">Sign-in, sign-up and 14 dashboard screens, delivered and launched in a live product.</p></section>
     <section class="cs-section">
       <div class="wrap cs-grid">
         <div class="cs-label rv"><h2>What I'd do next</h2></div>

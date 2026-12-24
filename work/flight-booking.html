@@ -76,6 +76,16 @@
       <div class="g"><span class="mono">My part</span><p>Home, results, round trip, fares and traveller details, from first sketches to handoff.</p></div>
       <div class="g"><span class="mono">The thread</span><p>At every step, people should know what they will pay.</p></div>
     </section>
+    <section class="wrap cs-q rv" aria-labelledby="q-title">
+      <h2 id="q-title">How do you keep people sure of the price across a long booking flow on a phone?</h2>
+      <p>Fares change with dates, passengers and offers. If the total surprises people at payment, the trust is gone. So the price had to stay visible, and explained, at every step.</p>
+    </section>
+    <section class="cs-section cs-process">
+      <div class="wrap">
+        <div class="section-head rv"><h2 class="section-title">How I worked</h2></div>
+        <ol class="cs-steps"><li class="rv"><h3>Map the chain</h3><p>I mapped the flow from Home to traveller details for iOS and Android, and sketched each step before designing it.</p></li><li class="rv"><h3>Iterate where it’s hard</h3><p>Round-trip results took three rounds and traveller details four. The hardest screens got the most passes.</p></li><li class="rv"><h3>Check the build</h3><p>I compared the live build with the designs, logged every difference for developers, and set type and icon rules on a Specs page.</p></li></ol>
+      </div>
+    </section>
     <div class="wrap stats rv" role="list">
       <div role="listitem"><b>3</b><span>rounds on round-trip results</span></div>
       <div role="listitem"><b>4</b><span>iterations of traveller details</span></div>
@@ -93,7 +103,8 @@
             <div>
               <span class="mono beat-n">01</span>
               <h3>Search first, everything else below.</h3>
-              <p>The search card leads, with One Way and Round Trip as tabs and departure auto-filled. Class and travellers open as bottom sheets, so nobody loses their place. Deals and help wait below the fold.</p>
+              <p>The search card leads, with One Way and Round Trip as tabs and departure auto-filled. Class and travellers open as bottom sheets. Deals and help wait below the fold.</p>
+              <p class="why"><b>Why</b> People open the app to search. Bottom sheets keep the form in view, so nobody loses their place.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="ph sheet">
@@ -116,7 +127,8 @@
             <div>
               <span class="mono beat-n">02</span>
               <h3>Compare flights at a glance.</h3>
-              <p>Each card shows times, duration, stops and price per adult, with the instant offer in one green line. A date strip checks nearby days, and the filters stay within reach of one thumb.</p>
+              <p>Each card shows times, duration, stops and price per adult, with the instant offer in one green line. A date strip checks nearby days.</p>
+              <p class="why"><b>Why</b> These are the facts people compare. Keeping them in the same spot on every card makes scanning fast, and the date strip answers “is tomorrow cheaper?” without a new search.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="ph">
@@ -133,7 +145,8 @@
             <div>
               <span class="mono beat-n">03</span>
               <h3>Two flights, one price.</h3>
-              <p>Onward and return are picked on one screen, with the combined total pinned at the bottom. Three rounds made that total bolder, then added the offer saving under it.</p>
+              <p>Onward and return are picked on one screen, with the combined total pinned at the bottom and the offer saving under it.</p>
+              <p class="why"><b>Why</b> Picking the flights on separate screens hides what the pair costs. A pinned total shows the real price with every tap.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="ph">
@@ -151,7 +164,8 @@
             <div>
               <span class="mono beat-n">04</span>
               <h3>No surprises in the fare.</h3>
-              <p>The fare breakup splits the price by passenger type, with fare rules right beside it, so refund terms are checked before paying.</p>
+              <p>The fare breakup splits the price by passenger type, with fare rules right beside it.</p>
+              <p class="why"><b>Why</b> Refund terms found after paying are a nasty surprise. Here they’re one tap from the price.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="ph">
@@ -171,6 +185,7 @@
               <span class="mono beat-n">05</span>
               <h3>A long form that feels short.</h3>
               <p>Travellers are grouped by type, the age and date pickers open as sheets, offers fold away, and the total and Continue stay pinned.</p>
+              <p class="why"><b>Why</b> The airline needs every detail, so nothing could be cut. Grouping and folding make the form feel shorter instead.</p>
             </div>
             <figure class="stage pv-b beat-vis" style="margin:0">
               <div class="ph">
@@ -189,14 +204,15 @@
       </div>
     </section>
 
-    <section class="cs-section">
-      <div class="wrap cs-grid">
-        <div class="cs-label rv"><h2>Working with developers</h2></div>
-        <div class="prose">
-          <p class="rv">I compared the live build with the design and logged every difference for developers. A Specs page set typography and icon rules (Inter, icon colour and stroke width) so the build stayed consistent.</p>
-        </div>
+    
+    <section class="cs-section cs-vl">
+      <div class="wrap">
+        <div class="section-head rv"><h2 class="section-title">The look and feel, and why</h2></div>
+        <p class="vl-intro rv">A booking app is a screen full of numbers, so the system is built to make numbers easy to read.</p>
+        <div class="vl-grid"><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-fonts"><span style="font-family:Inter, system-ui">06:10 → 08:40</span><span style="font-family:Inter, system-ui">₹4,510</span></div></div><h3>Inter, everywhere</h3><p>One typeface across the app, fixed on the Specs page.</p><p class="why"><b>Why</b> Inter stays clear at small sizes, and its figures can line up in columns. That matters when most of a screen is times and fares.</p></article><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-parts"><span class="p-save">Instant offer applied</span></div></div><h3>Green means savings</h3><p>The instant offer on each flight card is the green line.</p><p class="why"><b>Why</b> When one colour is kept for money you save, people can spot a deal without reading every card.</p></article><article class="vl-card rv"><div class="vl-vis" aria-hidden="true"><div class="vl-icons"><svg viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></svg><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg></div></div><h3>One icon rule</h3><p>Icons share one colour and one stroke width, set on the Specs page.</p><p class="why"><b>Why</b> Two platforms and several developers. One rule keeps the icons looking like one set on iOS and Android.</p></article></div>
       </div>
     </section>
+<section class="wrap cs-outcome rv" aria-label="Outcome"><p class="cs-out">Home, results, round trip, fares and traveller details, designed from first sketches to developer handoff for iOS and Android.</p></section>
     <section class="cs-section">
       <div class="wrap cs-grid">
         <div class="cs-label rv"><h2>What I'd do differently</h2></div>
