@@ -2463,3 +2463,44 @@ main { counter-reset: sec; }
 }
 /* keep pixel art crisp: no rotation on the blob or the art */
 .film-shot .film-pic, .film-shot .film-pic svg { transform: none !important; }
+
+/* ===== v77: new copy — section labels, intros, about story, skills, contact ===== */
+.fn-head.v77 { display: block !important; max-width: 720px; }
+.fn-head.v77 .v-kicker { margin: 0 0 var(--s1); font-family: var(--hand, "Caveat", cursive); font-size: 22px; line-height: 1.2; color: var(--muted); }
+.fn-head.v77 h2 { margin: 0; }
+.fn-head.v77 .fn-intro { margin: var(--s2) 0 0; max-width: 60ch; color: var(--muted); }
+/* hero */
+.fn-hero .fn-hi { white-space: normal !important; max-width: 34ch; margin-inline: auto !important; line-height: 1.25; }
+.fn-hero h1 { max-width: 20ch; margin-inline: auto; }
+.fn-hero .fn-sub + .fn-sub { margin-top: var(--s2) !important; }
+.fn-hero .fn-sub { max-width: 60ch !important; margin-inline: auto; }
+/* about */
+.fn-story { display: grid; gap: var(--s2); max-width: 62ch; margin-bottom: var(--s6); }
+.fn-story p { margin: 0; }
+#about .fn-story .fn-lead { margin: 0 0 var(--s1) !important; }
+.fn-story .fn-signoff { font-size: 24px !important; line-height: 1.25 !important; color: var(--ink); margin-top: var(--s1); }
+.fn-trail-h { margin: 0 0 var(--s3); font-size: 22px; line-height: 28px; }
+.fn-trail b { display: block; }
+/* skills */
+.v-skills { display: grid; gap: var(--s5) !important; }
+.v-skill { display: grid; gap: var(--s1); }
+@media (min-width: 900px) { .v-skill { grid-template-columns: 220px 1fr; gap: var(--s6); align-items: baseline; } }
+.v-skill .tag { margin: 0; font-size: 26px !important; line-height: 1.2; font-weight: 400 !important; font-family: var(--hand, "Caveat", cursive) !important; color: var(--ink); }
+.v-skill > div { display: grid; gap: var(--s1); max-width: 64ch; }
+.v-skill p { margin: 0; }
+/* hobbies: longer notes */
+.film-print p.hx-note span { max-width: 190px; }
+.film-print { max-width: 720px; }
+/* contact */
+.fn-contact .v-kicker { margin: 0 0 var(--s1); font-family: var(--hand, "Caveat", cursive); font-size: 24px; color: rgba(246,241,230,.75); }
+.fn-contact > h2 { text-wrap: balance; }
+.fn-contact > .fn-intro, .fn-contact > .fn-talk, .fn-contact > .v-kicker { margin-left: auto !important; margin-right: auto !important; }
+.fn-contact > .fn-intro { padding-right: max(0px, calc(100% - 56ch)); }
+.fn-contact .fn-intro { margin-top: 0 !important; margin-bottom: var(--s4) !important; color: rgba(246,241,230,.82); }
+.fn-talk { margin: 0 0 var(--s4); }
+.cta.cta-light { background: #f6f1e6 !important; color: #1d2116 !important; border: 0 !important; }
+.cta.cta-light:hover, .cta.cta-light:focus-visible { background: #e9c97a !important; }
+.fn-contact .fn-foot span:first-child { line-height: 1.6; }
+
+.v-skills .kw-hl, .fn-story .kw-hl { background: linear-gradient(transparent 62%, rgba(212,178,106,.55) 62%, rgba(212,178,106,.55) 92%, transparent 92%); }
+.fn-hero h1 { text-wrap: balance; }
